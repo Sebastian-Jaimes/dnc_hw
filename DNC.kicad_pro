@@ -590,21 +590,21 @@
           "show": true
         },
         {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
           "show": true
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Reference",
           "name": "Reference",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Value",
-          "name": "Value",
           "show": true
         },
         {
@@ -635,7 +635,7 @@
           "group_by": false,
           "label": "Description",
           "name": "Description",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -653,61 +653,61 @@
           "group_by": false,
           "label": "TC",
           "name": "TC",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Power",
           "name": "Power",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Tol",
           "name": "Tol",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "LCSC Part #",
           "name": "LCSC Part #",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Manufacturer",
           "name": "Manufacturer",
-          "show": false
+          "show": true
         },
         {
           "group_by": true,
           "label": "Mfg Part #",
           "name": "Mfg Part #",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Cost",
           "name": "Cost",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Supplier",
           "name": "Supplier",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Voltage",
           "name": "Voltage",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
           "label": "Current",
           "name": "Current",
-          "show": false
+          "show": true
         }
       ],
       "filter_string": "",
@@ -717,7 +717,16 @@
       "sort_asc": true,
       "sort_field": "Footprint"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "SDIO_SD": [
+        "SD_CLK",
+        "SD_CMD",
+        "SD_D0",
+        "SD_D1",
+        "SD_D2",
+        "SD_D3"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -766,7 +775,7 @@
         "uuid": "abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85"
       }
     ],
-    "used_designators": "#PWR1-162,D1-19,L1-4,J1-21,#FLG1-4,R1-56,C1-71,FB1-5,H1-8,SW1-5,U1-15,Y1-9,JP1-2,BZ1,Q1",
+    "used_designators": "#PWR1-162,D1-19,L1-5,J1-31,#FLG1-9,R1-56,C1-71,FB1-5,H1-8,SW1-5,U1-15,Y1-9,JP1-2,BZ1,Q1",
     "variants": []
   },
   "sheets": [
@@ -800,7 +809,7 @@
     ],
     [
       "d7757f75-c34c-4505-bdbd-a87a5b24a51e",
-      "Receptor"
+      "Interfaz"
     ],
     [
       "18620967-b01e-4bf5-b906-54a6ad8f63f3",
