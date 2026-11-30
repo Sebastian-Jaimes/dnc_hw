@@ -11,114 +11,6 @@
 		(company "${COMPANY}")
 	)
 	(lib_symbols)
-	(text "SD"
-		(exclude_from_sim no)
-		(at 182.118 163.576 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "04af0c69-2159-4c31-a50e-3b8e2475c200")
-	)
-	(text "ESC"
-		(exclude_from_sim no)
-		(at 44.45 73.914 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "0f58e4d9-61b6-43ba-86e1-a5789607b6f4")
-	)
-	(text "Flags"
-		(exclude_from_sim no)
-		(at 235.966 47.244 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "72f1b13b-34ea-4934-9f9a-76eb63a2968a")
-	)
-	(text "Sensor"
-		(exclude_from_sim no)
-		(at 42.418 129.032 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "8d57cb29-fb2d-4be2-8093-e9434a7dca88")
-	)
-	(text "Interfaz"
-		(exclude_from_sim no)
-		(at 201.168 122.428 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "8dbf44a0-e95e-4f7e-a25d-bf53bfdf7cae")
-	)
-	(text "USB"
-		(exclude_from_sim no)
-		(at 40.132 36.83 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "95ace881-61d8-4380-8e23-8f0df47df8fb")
-	)
-	(text "STM32\nF4"
-		(exclude_from_sim no)
-		(at 116.586 95.504 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "c1389833-1011-4296-84a8-ee62c83a444e")
-	)
-	(text "STM32\nG0"
-		(exclude_from_sim no)
-		(at 116.586 173.482 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "ca570fa1-0440-48d3-9576-ce3587d20856")
-	)
-	(text "PMS"
-		(exclude_from_sim no)
-		(at 103.124 38.862 0)
-		(effects
-			(font
-				(size 3.81 3.81)
-				(thickness 1.016)
-				(bold yes)
-			)
-		)
-		(uuid "d400322a-74d8-4fc5-a9aa-ee74bd2d1fa8")
-	)
 	(bus_entry
 		(at 152.4 173.99)
 		(size 2.54 -2.54)
@@ -1484,7 +1376,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\Indicadores.kicad_sch"
+		(property "Sheetfile" "modules/Indicadores.kicad_sch"
 			(at 218.44 57.7346 0)
 			(hide yes)
 			(show_name no)
@@ -1581,7 +1473,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\ESC.kicad_sch"
+		(property "Sheetfile" "modules/ESC.kicad_sch"
 			(at 30.48 83.1346 0)
 			(hide yes)
 			(show_name no)
@@ -1688,7 +1580,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\USB_POWER_IN.kicad_sch"
+		(property "Sheetfile" "modules/USB_POWER_IN.kicad_sch"
 			(at 30.48 43.7646 0)
 			(hide yes)
 			(show_name no)
@@ -1765,7 +1657,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\STM32G0B1.kicad_sch"
+		(property "Sheetfile" "modules/STM32G0B1.kicad_sch"
 			(at 93.98 193.6246 0)
 			(hide yes)
 			(show_name no)
@@ -1780,6 +1672,46 @@
 		(pin "3V3_SYS" input
 			(at 93.98 158.75 180)
 			(uuid "bd4e5570-265f-4fba-a731-0f5dfd391cda")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CURR_SENSE" input
+			(at 93.98 184.15 180)
+			(uuid "f0da6030-bce7-401c-abf4-83656759d846")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPS_PPS" input
+			(at 93.98 181.61 180)
+			(uuid "c53c9279-8882-434a-8340-802da93d58c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GPS_RX" input
+			(at 93.98 179.07 180)
+			(uuid "bb62c8db-b15b-4045-9e2d-d40c04c2217e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT_SENSE" input
+			(at 93.98 176.53 180)
+			(uuid "fe42534c-42bc-4220-839d-07c14d5c513f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1822,7 +1754,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\MicroSD.kicad_sch"
+		(property "Sheetfile" "modules/MicroSD.kicad_sch"
 			(at 166.37 174.5746 0)
 			(hide yes)
 			(show_name no)
@@ -1939,7 +1871,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\Sensores.kicad_sch"
+		(property "Sheetfile" "modules/Sensores.kicad_sch"
 			(at 30.48 145.3646 0)
 			(hide yes)
 			(show_name no)
@@ -2051,7 +1983,7 @@
 	)
 	(sheet
 		(at 176.53 105.41)
-		(size 43.18 34.29)
+		(size 43.18 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2076,8 +2008,8 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\Interfaz.kicad_sch"
-			(at 176.53 140.2846 0)
+		(property "Sheetfile" "modules/Interfaz.kicad_sch"
+			(at 176.53 142.8246 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2198,6 +2130,16 @@
 				(justify left)
 			)
 		)
+		(pin "GPS_PPS" output
+			(at 176.53 138.43 180)
+			(uuid "802a2388-b4b7-4c36-a877-c15e9fa5da05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "DNC"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85"
@@ -2233,7 +2175,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\STM32F405.kicad_sch"
+		(property "Sheetfile" "modules/STM32F405.kicad_sch"
 			(at 93.98 117.4246 0)
 			(hide yes)
 			(show_name no)
@@ -2660,7 +2602,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules\\POWER_MANAGEMENT_SYSTEM.kicad_sch"
+		(property "Sheetfile" "modules/POWER_MANAGEMENT_SYSTEM.kicad_sch"
 			(at 91.44 48.8446 0)
 			(hide yes)
 			(show_name no)

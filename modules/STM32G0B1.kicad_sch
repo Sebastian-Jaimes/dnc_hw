@@ -3543,10 +3543,6 @@
 		(uuid "0661d7a0-c0f5-41db-a563-e67003d2b2bc")
 	)
 	(no_connect
-		(at 175.26 105.41)
-		(uuid "0abb86fb-4ec0-4c60-b963-81d2260c3b31")
-	)
-	(no_connect
 		(at 119.38 85.09)
 		(uuid "12007407-c4d3-4bdb-937b-963ec7c6ae9d")
 	)
@@ -3623,14 +3619,6 @@
 		(uuid "93fa8298-b794-4bf3-aaf5-6247a32d3928")
 	)
 	(no_connect
-		(at 175.26 69.85)
-		(uuid "96d7191d-8121-431a-8e3e-6db6a4463e41")
-	)
-	(no_connect
-		(at 175.26 67.31)
-		(uuid "98d727e6-6d52-42fb-8124-25dbf49a4e75")
-	)
-	(no_connect
 		(at 119.38 128.27)
 		(uuid "9d1bdbe6-8cb4-4c75-a82a-b55a14ab41dd")
 	)
@@ -3661,10 +3649,6 @@
 	(no_connect
 		(at 119.38 115.57)
 		(uuid "bca82e86-fbc0-4e60-948e-4da5f0fdbcee")
-	)
-	(no_connect
-		(at 119.38 120.65)
-		(uuid "bce11e17-1f40-482e-8357-bb6b91fae121")
 	)
 	(no_connect
 		(at 119.38 140.97)
@@ -3856,7 +3840,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 118.11) (xy 95.25 118.11)
+			(xy 93.98 118.11) (xy 96.52 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3973,6 +3957,16 @@
 			(type default)
 		)
 		(uuid "35ae8c16-7e2b-4500-9b8e-1be074a9fc01")
+	)
+	(wire
+		(pts
+			(xy 175.26 67.31) (xy 185.42 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "365e7e25-0b5f-4c58-a79c-ab9d0194c727")
 	)
 	(wire
 		(pts
@@ -4226,7 +4220,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 118.11) (xy 95.25 120.65)
+			(xy 96.52 118.11) (xy 96.52 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4316,7 +4310,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 138.43) (xy 95.25 137.16)
+			(xy 96.52 138.43) (xy 96.52 137.16)
 		)
 		(stroke
 			(width 0)
@@ -4406,6 +4400,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 120.65) (xy 119.38 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbe9e446-f39a-412a-b26b-ef12ea60aa6f")
+	)
+	(wire
+		(pts
 			(xy 63.5 148.59) (xy 68.58 148.59)
 		)
 		(stroke
@@ -4466,7 +4470,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 138.43) (xy 119.38 138.43)
+			(xy 96.52 138.43) (xy 119.38 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4476,7 +4480,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 128.27) (xy 95.25 129.54)
+			(xy 96.52 128.27) (xy 96.52 129.54)
 		)
 		(stroke
 			(width 0)
@@ -4606,6 +4610,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 69.85) (xy 185.42 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb19a424-a53e-4a62-8bfd-519921901d93")
+	)
+	(wire
+		(pts
 			(xy 95.25 156.21) (xy 81.28 156.21)
 		)
 		(stroke
@@ -4623,6 +4637,16 @@
 			(type default)
 		)
 		(uuid "f2eafb2b-d9c4-4300-977a-c1048d949c4c")
+	)
+	(wire
+		(pts
+			(xy 175.26 105.41) (xy 185.42 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f41652a3-5c2d-45d4-9de9-93e5a6ffaa41")
 	)
 	(wire
 		(pts
@@ -4796,6 +4820,17 @@
 		)
 		(uuid "cdd5a455-1191-431a-b2b1-c51d01796bf1")
 	)
+	(hierarchical_label "CURR_SENSE"
+		(shape input)
+		(at 185.42 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "08dd1afb-f41f-4d8c-a199-57c037af1fd9")
+	)
 	(hierarchical_label "3V3_SYS"
 		(shape input)
 		(at 142.24 57.15 180)
@@ -4808,9 +4843,20 @@
 		)
 		(uuid "30af55dd-e704-423e-a957-d7bbf37bf7b0")
 	)
+	(hierarchical_label "GPS_RX"
+		(shape input)
+		(at 109.22 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "698a3a05-b2a9-454f-8ac1-6fd08a5c407e")
+	)
 	(hierarchical_label "3V3_SYS"
 		(shape input)
-		(at 92.71 118.11 180)
+		(at 93.98 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4832,6 +4878,17 @@
 		)
 		(uuid "7b386132-c4d7-4b9a-9a9d-bc097f3c635c")
 	)
+	(hierarchical_label "GPS_PPS"
+		(shape input)
+		(at 185.42 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9b1d6b02-7243-470c-b538-76697eab296b")
+	)
 	(hierarchical_label "3V3_SYS"
 		(shape input)
 		(at 114.3 29.21 180)
@@ -4843,6 +4900,17 @@
 			(justify right)
 		)
 		(uuid "a876d13b-3a29-438e-a3f6-88ba48e8b8ee")
+	)
+	(hierarchical_label "VBAT_SENSE"
+		(shape input)
+		(at 185.42 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca7adaaa-35c3-430c-91ab-9285db391ee9")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -5667,7 +5735,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED_Filled")
-		(at 95.25 124.46 90)
+		(at 96.52 124.46 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5678,7 +5746,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a33b780-0382-405a-aaea-512c7121bffd")
 		(property "Reference" "D11"
-			(at 99.06 123.5074 90)
+			(at 100.33 123.5074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5689,7 +5757,7 @@
 			)
 		)
 		(property "Value" "LED_Filled"
-			(at 99.06 126.0474 90)
+			(at 100.33 126.0474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5700,7 +5768,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 124.46 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5711,7 +5779,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 124.46 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5722,7 +5790,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode, filled shape"
-			(at 95.25 124.46 0)
+			(at 96.52 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5733,7 +5801,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 99.06 128.5874 90)
+			(at 100.33 128.5874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6179,7 +6247,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 95.25 133.35 0)
+		(at 96.52 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6190,7 +6258,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d841c03-8722-4b88-8102-962664a1ea54")
 		(property "Reference" "R47"
-			(at 97.79 132.0799 0)
+			(at 99.06 132.0799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6201,7 +6269,7 @@
 			)
 		)
 		(property "Value" "680"
-			(at 97.79 134.6199 0)
+			(at 99.06 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6212,7 +6280,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.266 133.604 90)
+			(at 97.536 133.604 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6223,7 +6291,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6234,7 +6302,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6245,7 +6313,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6256,7 +6324,7 @@
 			)
 		)
 		(property "Mfg Part #" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6267,7 +6335,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6278,7 +6346,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6289,7 +6357,7 @@
 			)
 		)
 		(property "Cost" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6300,7 +6368,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6310,7 +6378,7 @@
 			)
 		)
 		(property "Current" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6320,7 +6388,7 @@
 			)
 		)
 		(property "TC" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6330,7 +6398,7 @@
 			)
 		)
 		(property "Power" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6340,7 +6408,7 @@
 			)
 		)
 		(property "Tol" ""
-			(at 95.25 133.35 0)
+			(at 96.52 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
