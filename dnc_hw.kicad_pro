@@ -504,7 +504,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "DNC.kicad_pro",
+    "filename": "dnc_hw.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -770,7 +770,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "DNC.kicad_sch",
+        "filename": "dnc_hw.kicad_sch",
         "name": "DNC",
         "uuid": "abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85"
       }

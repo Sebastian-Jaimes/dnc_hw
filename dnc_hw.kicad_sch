@@ -1376,7 +1376,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/Indicadores.kicad_sch"
+		(property "Sheetfile" "sheets/Indicadores.kicad_sch"
 			(at 218.44 57.7346 0)
 			(hide yes)
 			(show_name no)
@@ -1473,7 +1473,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/ESC.kicad_sch"
+		(property "Sheetfile" "sheets/ESC.kicad_sch"
 			(at 30.48 83.1346 0)
 			(hide yes)
 			(show_name no)
@@ -1580,7 +1580,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/USB_POWER_IN.kicad_sch"
+		(property "Sheetfile" "sheets/USB_POWER_IN.kicad_sch"
 			(at 30.48 43.7646 0)
 			(hide yes)
 			(show_name no)
@@ -1657,7 +1657,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/STM32G0B1.kicad_sch"
+		(property "Sheetfile" "sheets/STM32G0B1.kicad_sch"
 			(at 93.98 193.6246 0)
 			(hide yes)
 			(show_name no)
@@ -1754,7 +1754,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/MicroSD.kicad_sch"
+		(property "Sheetfile" "sheets/MicroSD.kicad_sch"
 			(at 166.37 174.5746 0)
 			(hide yes)
 			(show_name no)
@@ -1871,7 +1871,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/Sensores.kicad_sch"
+		(property "Sheetfile" "sheets/Sensores.kicad_sch"
 			(at 30.48 145.3646 0)
 			(hide yes)
 			(show_name no)
@@ -2008,7 +2008,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/Interfaz.kicad_sch"
+		(property "Sheetfile" "sheets/Interfaz.kicad_sch"
 			(at 176.53 142.8246 0)
 			(hide yes)
 			(show_name no)
@@ -2175,7 +2175,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/STM32F405.kicad_sch"
+		(property "Sheetfile" "sheets/STM32F405.kicad_sch"
 			(at 93.98 117.4246 0)
 			(hide yes)
 			(show_name no)
@@ -2602,7 +2602,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "modules/POWER_MANAGEMENT_SYSTEM.kicad_sch"
+		(property "Sheetfile" "sheets/POWER_MANAGEMENT_SYSTEM.kicad_sch"
 			(at 91.44 48.8446 0)
 			(hide yes)
 			(show_name no)
