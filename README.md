@@ -18,3 +18,6 @@ Hardware del DNC: controlador de vuelo STM32F405 + STM32G0B1 en una sola placa (
 ## Documentación
 - `CHANGELOG.md`: revisiones y versiones liberadas.
 - `docs/decisions.md`: decisiones de diseño.
+
+## Licencia
+MIT, ver [LICENSE](LICENSE).
