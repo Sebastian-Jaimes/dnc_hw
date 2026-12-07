@@ -7,7 +7,7 @@
 	(title_block
 		(title "${TITLE}")
 		(date "2024-10-27")
-		(rev "${VERSION}")
+		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
 	(lib_symbols)
