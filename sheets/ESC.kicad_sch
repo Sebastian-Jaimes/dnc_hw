@@ -2464,7 +2464,7 @@
 			(uuid "fedaad08-3088-4474-9812-4aad28c44bd6")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J17")
 					(unit 1)
@@ -2648,7 +2648,7 @@
 			(uuid "2a3f3080-ee3b-47c0-a757-a1f25937fc64")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J16")
 					(unit 1)
@@ -2816,7 +2816,7 @@
 			(uuid "df8cc150-265e-4a77-9987-357dfa844a94")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "C47")
 					(unit 1)
@@ -3000,7 +3000,7 @@
 			(uuid "65a9d7ad-f578-4144-936b-9622222b5edd")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J26")
 					(unit 1)
@@ -3184,7 +3184,7 @@
 			(uuid "66e75d42-baf3-46af-b746-6f45f893040b")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J19")
 					(unit 1)
@@ -3368,7 +3368,7 @@
 			(uuid "c1d06a39-17c8-48a2-9248-0bbef91eea21")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J25")
 					(unit 1)
@@ -3552,7 +3552,7 @@
 			(uuid "c3264260-7cc8-4f0e-8b2b-63ff4660dc90")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J14")
 					(unit 1)
@@ -3766,7 +3766,7 @@
 			(uuid "ed7bae9a-9ea3-4930-acd3-fad825613c64")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "U12")
 					(unit 1)
@@ -3950,7 +3950,7 @@
 			(uuid "46ee2421-6853-4f8e-aba3-a10c465fed14")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J12")
 					(unit 1)
@@ -4134,7 +4134,7 @@
 			(uuid "3e12690b-c361-4a78-9150-c73bdaa09a5b")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "R40")
 					(unit 1)
@@ -4318,7 +4318,7 @@
 			(uuid "3274f1ac-694c-472c-ba92-33cf47d5ee90")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J23")
 					(unit 1)
@@ -4501,7 +4501,7 @@
 			(uuid "cf5b2d9e-890a-4979-8b42-b7ed677301c8")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "#PWR072")
 					(unit 1)
@@ -4580,7 +4580,7 @@
 			(uuid "af7022f8-3073-4d49-afe5-704e4d4446ba")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "#PWR070")
 					(unit 1)
@@ -4764,7 +4764,7 @@
 			(uuid "3177f80e-377c-4ee4-b881-dbc02cefbe74")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J15")
 					(unit 1)
@@ -4948,7 +4948,7 @@
 			(uuid "15b828c3-8951-4a7c-ad1c-a5d0ea5aba7f")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J20")
 					(unit 1)
@@ -5132,7 +5132,7 @@
 			(uuid "4674d6fa-7476-4e1b-8e94-7ec56439f65a")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J11")
 					(unit 1)
@@ -5316,7 +5316,7 @@
 			(uuid "a93f92f0-b2ed-4008-86fe-1824905b1895")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "R42")
 					(unit 1)
@@ -5500,7 +5500,7 @@
 			(uuid "487c2c54-168d-4d49-966c-428bec2f3f3b")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J24")
 					(unit 1)
@@ -5683,7 +5683,7 @@
 			(uuid "989df823-9d53-4d90-a50d-e7b62485dbc8")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "#PWR073")
 					(unit 1)
@@ -5867,7 +5867,7 @@
 			(uuid "6e504311-bc3f-4474-9c6e-336639461eed")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J22")
 					(unit 1)
@@ -6051,7 +6051,7 @@
 			(uuid "6577a7a4-5a2b-4872-81ca-f1cf4484ec8a")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J18")
 					(unit 1)
@@ -6235,7 +6235,7 @@
 			(uuid "e74e77e6-fff8-4325-a313-1410700a9192")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "R41")
 					(unit 1)
@@ -6419,7 +6419,7 @@
 			(uuid "5d18112a-5098-4ae0-9290-08ba7110293f")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "R43")
 					(unit 1)
@@ -6603,7 +6603,7 @@
 			(uuid "33a50dd7-5fe1-445e-bcb5-849fb092c976")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "#PWR071")
 					(unit 1)
@@ -6787,7 +6787,7 @@
 			(uuid "caf0588c-c941-49e8-abfc-1f2491dbe795")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J21")
 					(unit 1)
@@ -6971,7 +6971,7 @@
 			(uuid "9269fdf4-c932-4353-bfdf-8b6bdc0a843f")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/18620967-b01e-4bf5-b906-54a6ad8f63f3"
 					(reference "J13")
 					(unit 1)

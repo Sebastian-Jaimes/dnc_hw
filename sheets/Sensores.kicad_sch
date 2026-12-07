@@ -2534,7 +2534,7 @@
 			(uuid "04f22036-b7a4-41ab-826a-184a0fbda84e")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "JP1")
 					(unit 1)
@@ -2762,7 +2762,7 @@
 			(uuid "96037c12-17dd-4c07-969d-a0e5a858f47f")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "U14")
 					(unit 1)
@@ -2950,7 +2950,7 @@
 			(uuid "f0d5c3bc-59d0-46ef-a826-a510451f232f")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "R45")
 					(unit 1)
@@ -3029,7 +3029,7 @@
 			(uuid "c8e04620-a1e1-43eb-94ed-6f7df26e3ec5")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "#PWR075")
 					(unit 1)
@@ -3239,7 +3239,7 @@
 			(uuid "d0159b6a-9aae-4ec2-a540-30e967527f1f")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "C50")
 					(unit 1)
@@ -3318,7 +3318,7 @@
 			(uuid "5edb514f-1d23-4bec-a15e-568087ee9b58")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "#PWR077")
 					(unit 1)
@@ -3528,7 +3528,7 @@
 			(uuid "bcaa896d-f810-4715-abf9-b00d2c04bf81")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "C49")
 					(unit 1)
@@ -3738,7 +3738,7 @@
 			(uuid "b25646d6-69bf-4374-b30e-542eb334c192")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "C48")
 					(unit 1)
@@ -3926,7 +3926,7 @@
 			(uuid "e07af523-100c-4ae4-bee5-4f8f1cba70a3")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "R46")
 					(unit 1)
@@ -4005,7 +4005,7 @@
 			(uuid "e908a5f6-3b87-4cd4-a0a6-d93483785cef")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "#PWR074")
 					(unit 1)
@@ -4084,7 +4084,7 @@
 			(uuid "997be4b4-7ed7-4aa8-9113-98a2ae9c96e9")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "#PWR079")
 					(unit 1)
@@ -4163,7 +4163,7 @@
 			(uuid "8dfab88f-1e40-4204-840e-34bd1bf5bc57")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "#PWR078")
 					(unit 1)
@@ -4379,7 +4379,7 @@
 			(uuid "24ca2435-1313-400d-8bf9-bb555164b726")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "U13")
 					(unit 1)
@@ -4589,7 +4589,7 @@
 			(uuid "28bed5b0-9d69-423b-9cac-5c02336c8562")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "C51")
 					(unit 1)
@@ -4668,7 +4668,7 @@
 			(uuid "36b50125-cda7-45e1-9c41-9cc3ce6094a4")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "#PWR080")
 					(unit 1)
@@ -4747,7 +4747,7 @@
 			(uuid "767de7e3-d721-4407-8625-79bc60959740")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "#PWR076")
 					(unit 1)
@@ -4934,7 +4934,7 @@
 			(uuid "8c2d319a-19b1-4286-923d-cc9b1dc4cd53")
 		)
 		(instances
-			(project "DNC"
+			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c7e61742-03fb-4f4f-aef3-37e8cfb255c2"
 					(reference "R44")
 					(unit 1)
