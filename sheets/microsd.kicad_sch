@@ -1231,7 +1231,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:TPD6F003"
+		(symbol "SJ_Protection:TPD6F002"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1248,7 +1248,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "TPD6F003"
+			(property "Value" "TPD6F002"
 				(at 7.62 12.065 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1259,7 +1259,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "Package_SON:Texas_R-PWSON-N12_EP0.4x2mm"
+			(property "Footprint" ""
 				(at -1.27 -13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1270,7 +1270,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tpd6f003.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd6f002.pdf"
 				(at 3.81 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1281,7 +1281,7 @@
 					)
 				)
 			)
-			(property "Description" "6 channel EMI filters with integrated ESD protection"
+			(property "Description" "6-channel EMI filter (Pi C-R-C, 100 Ohm, 34 pF) with ESD protection, WSON-12 DSV 3x1.35mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1292,7 +1292,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "EMI, ESD protection"
+			(property "ki_keywords" "EMI filter ESD protection TVS SD card LCD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1303,7 +1303,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*WSON*EP0.4x2mm*"
+			(property "ki_fp_filters" "*WSON*12*1.35mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1314,7 +1314,117 @@
 					)
 				)
 			)
-			(symbol "TPD6F003_0_1"
+			(property "Manufacturer" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfg Part #" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part #" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Cost" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "TC" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Power" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Tol" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPD6F002_0_1"
 				(rectangle
 					(start -17.78 10.16)
 					(end 17.78 -10.16)
@@ -1579,7 +1689,7 @@
 					)
 				)
 			)
-			(symbol "TPD6F003_1_1"
+			(symbol "TPD6F002_1_1"
 				(pin passive line
 					(at -20.32 7.62 0)
 					(length 2.54)
@@ -1932,26 +2042,6 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "${ERC_ERROR TODO}Corregir símbolo del TPD6F002"
-		(exclude_from_sim no)
-		(at 139.954 85.598 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "0f0cc7be-5290-4ce6-a89b-c78be7a5be3f")
-	)
-	(text "${ERC_ERROR TODO}Corregir footprint del TPD6F002"
-		(exclude_from_sim no)
-		(at 140.208 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f09f608a-9764-45d4-9e6e-8671b0528049")
 	)
 	(junction
 		(at 200.66 68.58)
@@ -3594,7 +3684,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:TPD6F003")
+		(lib_id "SJ_Protection:TPD6F002")
 		(at 139.7 110.49 0)
 		(unit 1)
 		(body_style 1)
@@ -3625,7 +3715,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:Texas_R-PWSON-N12_EP0.4x2mm"
+		(property "Footprint" ""
 			(at 138.43 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3647,7 +3737,7 @@
 				)
 			)
 		)
-		(property "Description" "FILTER RC(PI) 100 OHMS ESD SMD"
+		(property "Description" "6-channel EMI filter (Pi C-R-C, 100 Ohm, 34 pF) with ESD protection, WSON-12 DSV 3x1.35mm"
 			(at 139.7 110.49 0)
 			(hide yes)
 			(show_name no)
