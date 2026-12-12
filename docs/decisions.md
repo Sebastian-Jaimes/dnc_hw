@@ -6,6 +6,9 @@ Una línea por decisión; la más reciente arriba. Decisiones anteriores al 2026
 
 | Fecha | Decisión | Por qué |
 |---|---|---|
+| 2026-12-12 | Hoja raíz con un bus por interfaz (alias de bus) | Esquema legible; los nombres de red no cambian |
+| 2026-12-12 | Enlace SPI F405↔G0B1 (PB12–PB15 ↔ PA4–PA7) con LINK_IRQ y NRST_F4 | Pinout validado en CubeMX |
+| 2026-12-07 | Conectores del G0B1 en una hoja propia, `Interfaz_G0` | Cada MCU con su hoja de conectores |
 | 2026-10-14 | Brújula del GPS en I2C1, compartido con el BMP581 | el I2C2 del F405 comparte pines con la USART3 del ELRS; compartir baro y brújula es habitual en F405. Conector del GPS con ESD y R serie |
 | 2026-10-14 | Video digital (conector estilo DJI, 6 pines) alimentado desde VBAT filtrado | Una UART (MSP DisplayPort), sin video en la placa, bajo costo |
 | 2026-10-14 | OSD analógico (AT7456E) como placa hija futura, en SPI2 compartido + `OSD_CS` reservado | No encarece el MVP1 y el F405 no tiene otro SPI libre |
