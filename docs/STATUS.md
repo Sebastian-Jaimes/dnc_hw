@@ -1,5 +1,5 @@
 # Estado
 
 - **Revisión:** P1 (sin liberar)
-- **Esquemático:** arquitectura y enlace F405↔G0B1 cerrados; faltan los conectores del G0B1, test points, agujeros de montaje, huellas y números de parte.
-- **Siguiente paso:** cerrar el esquemático y pasar al layout.
+- **Esquemático:** contenido completo (G0B1 con LiDAR, EXP y PAYLOAD; test points; agujeros M3); ERC en 0.
+- **Siguiente paso:** reorganizar las hojas para la lectura (flujo de izquierda a derecha, rieles por el borde superior), valores de cristales y LEDs, y revisión con checklist.
