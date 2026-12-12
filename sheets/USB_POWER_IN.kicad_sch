@@ -2042,17 +2042,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "USB TYPE C POWER IN SCHEMATIC"
-		(exclude_from_sim no)
-		(at 88.646 23.876 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-				(thickness 0.635)
-			)
-		)
-		(uuid "a1e95e98-b775-4c90-8b6d-3af5ca670751")
-	)
 	(junction
 		(at 138.43 86.36)
 		(diameter 0)
@@ -3529,7 +3518,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 182.88 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)

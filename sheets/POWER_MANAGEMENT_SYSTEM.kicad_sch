@@ -5084,7 +5084,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 82.55 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5271,7 +5271,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.91K"
+		(property "Value" "1.91k"
 			(at 243.84 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5774,7 +5774,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "27K"
+		(property "Value" "27k"
 			(at 101.6 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7610,7 +7610,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "49.9K"
+		(property "Value" "49.9k"
 			(at 160.02 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8558,7 +8558,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4700pF"
+		(property "Value" "4.7nF"
 			(at 161.29 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9279,7 +9279,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 116.84 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9994,7 +9994,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 256.54 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10443,7 +10443,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 140.97 33.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10611,7 +10611,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 71.12 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11309,7 +11309,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 243.84 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11653,7 +11653,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 71.12 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12118,7 +12118,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "68.1K"
+		(property "Value" "68.1k"
 			(at 133.35 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12727,7 +12727,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "1k"
 			(at 184.15 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12914,7 +12914,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100K"
+		(property "Value" "100k"
 			(at 161.29 134.6199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13456,7 +13456,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 194.31 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13993,7 +13993,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.01uF"
+		(property "Value" "10nF"
 			(at 137.16 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14180,7 +14180,7 @@
 				)
 			)
 		)
-		(property "Value" "332K"
+		(property "Value" "332k"
 			(at 130.81 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)

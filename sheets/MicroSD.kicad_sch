@@ -1943,17 +1943,6 @@
 		)
 		(uuid "0f0cc7be-5290-4ce6-a89b-c78be7a5be3f")
 	)
-	(text "MICROSD CONNECTOR SCHEMATIC"
-		(exclude_from_sim no)
-		(at 145.796 26.924 0)
-		(effects
-			(font
-				(size 5.08 5.08)
-				(thickness 0.635)
-			)
-		)
-		(uuid "df5849f7-8e01-4207-8fa9-4c1ae08a1b8c")
-	)
 	(text "${ERC_ERROR TODO}Corregir footprint del TPD6F002"
 		(exclude_from_sim no)
 		(at 140.208 88.9 0)
@@ -2833,7 +2822,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "47k"
 			(at 107.95 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3230,7 +3219,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "47k"
 			(at 100.33 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3417,7 +3406,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 204.47 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3845,7 +3834,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "47k"
 			(at 92.71 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4217,7 +4206,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "47k"
 			(at 85.09 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5135,7 +5124,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "47k"
 			(at 115.57 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)

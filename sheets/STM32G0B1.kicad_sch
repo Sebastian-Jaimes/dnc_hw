@@ -5514,7 +5514,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 182.88 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8157,7 +8157,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 144.78 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9360,7 +9360,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 132.08 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9606,7 +9606,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 85.09 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
