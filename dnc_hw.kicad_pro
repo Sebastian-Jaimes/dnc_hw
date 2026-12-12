@@ -1288,6 +1288,12 @@
       "sort_field": "Footprint"
     },
     "bus_aliases": {
+      "EXP": [
+        "EXP_TX",
+        "EXP_RX",
+        "EXP_SCL",
+        "EXP_SDA"
+      ],
       "GPS": [
         "GPS_TX",
         "GPS_RX",
@@ -1302,6 +1308,12 @@
         "LED_ERROR",
         "BUZZER"
       ],
+      "LIDAR": [
+        "LIDAR_TX",
+        "LIDAR_RX",
+        "LIDAR_SCL",
+        "LIDAR_SDA"
+      ],
       "LINK": [
         "LINK_SCK",
         "LINK_MOSI",
@@ -1315,6 +1327,12 @@
         "MTR2",
         "MTR3",
         "MTR4"
+      ],
+      "PAYLOAD": [
+        "LEDSTRIP",
+        "GIMBAL_PWM1",
+        "GIMBAL_PWM2",
+        "CAM_TRIG"
       ],
       "RC": [
         "RC_TX",
@@ -1444,7 +1462,7 @@
         "uuid": "abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85"
       }
     ],
-    "used_designators": "#FLG1-9,#PWR1-162,BZ1,C1-71,D1-19,FB1-5,H1-8,J1-31,JP1-2,L1-5,Q1,R1-56,SW1-5,U1-15,Y1-9",
+    "used_designators": "#FLG1-9,#PWR1-162,BZ1,C1-71,D1-19,FB1-5,H1-8,J1-33,JP1-2,L1-5,Q1,R1-56,SW1-5,U1-18,Y1-9",
     "variants": []
   },
   "sheets": [
@@ -1487,6 +1505,10 @@
     [
       "c7e61742-03fb-4f4f-aef3-37e8cfb255c2",
       "sensors"
+    ],
+    [
+      "be4ab6cf-7a77-4658-bf1b-768fcc7dbf01",
+      "interface-g0b1"
     ]
   ],
   "text_variables": {
