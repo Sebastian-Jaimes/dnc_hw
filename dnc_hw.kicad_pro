@@ -1137,12 +1137,6 @@
       "fields_ordered": [
         {
           "group_by": false,
-          "label": "Footprint",
-          "name": "Footprint",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": true
@@ -1175,6 +1169,12 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Footprint",
+          "name": "Footprint",
           "show": true
         },
         {
@@ -1282,10 +1282,10 @@
       ],
       "filter_string": "",
       "group_symbols": true,
-      "include_excluded_from_bom": false,
+      "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Footprint"
+      "sort_field": "${ITEM_NUMBER}"
     },
     "bus_aliases": {
       "EXP": [
@@ -1462,7 +1462,7 @@
         "uuid": "abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85"
       }
     ],
-    "used_designators": "#FLG1-9,#PWR1-162,BZ1,C1-71,D1-19,FB1-5,H1-8,J1-33,JP1-2,L1-5,Q1,R1-56,SW1-5,U1-18,Y1-9",
+    "used_designators": "#FLG1-9,#PWR1-162,BZ1,C1-71,D1-19,FB1-5,H1-8,J1-33,JP1-2,L1-5,Q1,R1-56,SW1-5,TP1-8,U1-18,Y1-9",
     "variants": []
   },
   "sheets": [
