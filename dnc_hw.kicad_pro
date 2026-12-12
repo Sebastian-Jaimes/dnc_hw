@@ -257,7 +257,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "${VERSION}"
+      "sch_revision": "${REVISION}"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -536,53 +536,14 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "POWER_HIGH",
+        "name": "HIGH_SPEED",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(132, 0, 0, 1.000)",
-        "track_width": 0.2,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
-        "wire_width": 12
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "POWER",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
-        "schematic_color": "rgba(255, 128, 0, 1.000)",
-        "track_width": 0.2,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
-        "wire_width": 10
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "USB_DIFF",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
-        "schematic_color": "rgba(0, 194, 194, 1.000)",
+        "priority": 3,
+        "schematic_color": "rgb(148, 97, 160)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -593,15 +554,50 @@
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "HIGH_SPEED",
+        "name": "POWER",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
-        "schematic_color": "rgba(128, 0, 160, 1.000)",
+        "priority": 1,
+        "schematic_color": "rgb(255, 205, 155)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 10
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "POWER_HIGH",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(132, 80, 80)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 12
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_DIFF",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(118, 194, 194)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -621,11 +617,23 @@
       },
       {
         "netclass": "POWER_HIGH",
+        "pattern": "*/VIN_RAW"
+      },
+      {
+        "netclass": "POWER_HIGH",
         "pattern": "VIN_MTR"
       },
       {
         "netclass": "POWER_HIGH",
+        "pattern": "*/VIN_MTR"
+      },
+      {
+        "netclass": "POWER_HIGH",
         "pattern": "VBAT_VTX"
+      },
+      {
+        "netclass": "POWER_HIGH",
+        "pattern": "*/VBAT_VTX"
       },
       {
         "netclass": "POWER",
@@ -633,7 +641,15 @@
       },
       {
         "netclass": "POWER",
+        "pattern": "*/GND"
+      },
+      {
+        "netclass": "POWER",
         "pattern": "5V_SYS"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "*/5V_SYS"
       },
       {
         "netclass": "POWER",
@@ -641,7 +657,15 @@
       },
       {
         "netclass": "POWER",
+        "pattern": "*/3V3_SYS"
+      },
+      {
+        "netclass": "POWER",
         "pattern": "3V3_SEN"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "*/3V3_SEN"
       },
       {
         "netclass": "POWER",
@@ -649,7 +673,15 @@
       },
       {
         "netclass": "POWER",
+        "pattern": "*/VBUS"
+      },
+      {
+        "netclass": "POWER",
         "pattern": "VBUS_FILTER"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "*/VBUS_FILTER"
       },
       {
         "netclass": "POWER",
@@ -657,7 +689,15 @@
       },
       {
         "netclass": "POWER",
+        "pattern": "*/VDDA_F4"
+      },
+      {
+        "netclass": "POWER",
         "pattern": "VREF_G0"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "*/VREF_G0"
       },
       {
         "netclass": "POWER",
@@ -665,7 +705,15 @@
       },
       {
         "netclass": "POWER",
+        "pattern": "*/VCAP_1"
+      },
+      {
+        "netclass": "POWER",
         "pattern": "VCAP_2"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "*/VCAP_2"
       },
       {
         "netclass": "USB_DIFF",
@@ -673,7 +721,15 @@
       },
       {
         "netclass": "USB_DIFF",
+        "pattern": "*/USB_DP"
+      },
+      {
+        "netclass": "USB_DIFF",
         "pattern": "USB_DN"
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "*/USB_DN"
       },
       {
         "netclass": "USB_DIFF",
@@ -681,7 +737,15 @@
       },
       {
         "netclass": "USB_DIFF",
+        "pattern": "*/USB_CONN_DP"
+      },
+      {
+        "netclass": "USB_DIFF",
         "pattern": "USB_CONN_DN"
+      },
+      {
+        "netclass": "USB_DIFF",
+        "pattern": "*/USB_CONN_DN"
       },
       {
         "netclass": "HIGH_SPEED",
@@ -689,7 +753,15 @@
       },
       {
         "netclass": "HIGH_SPEED",
+        "pattern": "*/SD_CLK"
+      },
+      {
+        "netclass": "HIGH_SPEED",
         "pattern": "SD_CMD"
+      },
+      {
+        "netclass": "HIGH_SPEED",
+        "pattern": "*/SD_CMD"
       },
       {
         "netclass": "HIGH_SPEED",
@@ -697,7 +769,15 @@
       },
       {
         "netclass": "HIGH_SPEED",
+        "pattern": "*/SD_D0"
+      },
+      {
+        "netclass": "HIGH_SPEED",
         "pattern": "SD_D1"
+      },
+      {
+        "netclass": "HIGH_SPEED",
+        "pattern": "*/SD_D1"
       },
       {
         "netclass": "HIGH_SPEED",
@@ -705,7 +785,15 @@
       },
       {
         "netclass": "HIGH_SPEED",
+        "pattern": "*/SD_D2"
+      },
+      {
+        "netclass": "HIGH_SPEED",
         "pattern": "SD_D3"
+      },
+      {
+        "netclass": "HIGH_SPEED",
+        "pattern": "*/SD_D3"
       },
       {
         "netclass": "HIGH_SPEED",
@@ -713,7 +801,15 @@
       },
       {
         "netclass": "HIGH_SPEED",
+        "pattern": "*/IMU_SCK"
+      },
+      {
+        "netclass": "HIGH_SPEED",
         "pattern": "IMU_MOSI"
+      },
+      {
+        "netclass": "HIGH_SPEED",
+        "pattern": "*/IMU_MOSI"
       },
       {
         "netclass": "HIGH_SPEED",
@@ -721,7 +817,15 @@
       },
       {
         "netclass": "HIGH_SPEED",
+        "pattern": "*/IMU_MISO"
+      },
+      {
+        "netclass": "HIGH_SPEED",
         "pattern": "LINK_SCK"
+      },
+      {
+        "netclass": "HIGH_SPEED",
+        "pattern": "*/LINK_SCK"
       },
       {
         "netclass": "HIGH_SPEED",
@@ -729,7 +833,15 @@
       },
       {
         "netclass": "HIGH_SPEED",
+        "pattern": "*/LINK_MOSI"
+      },
+      {
+        "netclass": "HIGH_SPEED",
         "pattern": "LINK_MISO"
+      },
+      {
+        "netclass": "HIGH_SPEED",
+        "pattern": "*/LINK_MISO"
       }
     ]
   },
@@ -766,258 +878,258 @@
     },
     "bom_presets": [
       {
-        "name": "JLCPCB_SMT",
-        "sort_field": "Reference",
-        "sort_asc": true,
-        "filter_string": "",
-        "group_symbols": true,
         "exclude_dnp": true,
-        "include_excluded_from_bom": false,
         "fields_ordered": [
           {
-            "name": "Value",
+            "group_by": true,
             "label": "Comment",
-            "show": true,
-            "group_by": true
+            "name": "Value",
+            "show": true
           },
           {
-            "name": "Reference",
+            "group_by": false,
             "label": "Designator",
-            "show": true,
-            "group_by": false
+            "name": "Reference",
+            "show": true
           },
           {
-            "name": "Footprint",
+            "group_by": true,
             "label": "Footprint",
-            "show": true,
-            "group_by": true
+            "name": "Footprint",
+            "show": true
           },
           {
-            "name": "LCSC Part #",
+            "group_by": true,
             "label": "LCSC Part #",
-            "show": true,
-            "group_by": true
+            "name": "LCSC Part #",
+            "show": true
           }
-        ]
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": false,
+        "name": "JLCPCB_SMT",
+        "sort_asc": true,
+        "sort_field": "Reference"
       },
       {
+        "exclude_dnp": true,
+        "fields_ordered": [
+          {
+            "group_by": false,
+            "label": "Qty",
+            "name": "${QUANTITY}",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Designator",
+            "name": "Reference",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Value",
+            "name": "Value",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Package",
+            "name": "Footprint",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Manufacturer",
+            "name": "Manufacturer",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Mfg Part #",
+            "name": "Mfg Part #",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Description",
+            "name": "Description",
+            "show": true
+          }
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": false,
         "name": "PCBWay_SMT",
-        "sort_field": "Reference",
         "sort_asc": true,
-        "filter_string": "",
-        "group_symbols": true,
-        "exclude_dnp": true,
-        "include_excluded_from_bom": false,
-        "fields_ordered": [
-          {
-            "name": "${QUANTITY}",
-            "label": "Qty",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "Reference",
-            "label": "Designator",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "Value",
-            "label": "Value",
-            "show": true,
-            "group_by": true
-          },
-          {
-            "name": "Footprint",
-            "label": "Package",
-            "show": true,
-            "group_by": true
-          },
-          {
-            "name": "Manufacturer",
-            "label": "Manufacturer",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "Mfg Part #",
-            "label": "Mfg Part #",
-            "show": true,
-            "group_by": true
-          },
-          {
-            "name": "Description",
-            "label": "Description",
-            "show": true,
-            "group_by": false
-          }
-        ]
+        "sort_field": "Reference"
       },
       {
+        "exclude_dnp": true,
+        "fields_ordered": [
+          {
+            "group_by": false,
+            "label": "Qty",
+            "name": "${QUANTITY}",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Designator",
+            "name": "Reference",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Value",
+            "name": "Value",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Package",
+            "name": "Footprint",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Manufacturer",
+            "name": "Manufacturer",
+            "show": true
+          },
+          {
+            "group_by": true,
+            "label": "Mfg Part #",
+            "name": "Mfg Part #",
+            "show": true
+          },
+          {
+            "group_by": false,
+            "label": "Description",
+            "name": "Description",
+            "show": true
+          }
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": false,
         "name": "Bittele_SMT",
-        "sort_field": "Reference",
         "sort_asc": true,
-        "filter_string": "",
-        "group_symbols": true,
-        "exclude_dnp": true,
-        "include_excluded_from_bom": false,
-        "fields_ordered": [
-          {
-            "name": "${QUANTITY}",
-            "label": "Qty",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "Reference",
-            "label": "Designator",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "Value",
-            "label": "Value",
-            "show": true,
-            "group_by": true
-          },
-          {
-            "name": "Footprint",
-            "label": "Package",
-            "show": true,
-            "group_by": true
-          },
-          {
-            "name": "Manufacturer",
-            "label": "Manufacturer",
-            "show": true,
-            "group_by": false
-          },
-          {
-            "name": "Mfg Part #",
-            "label": "Mfg Part #",
-            "show": true,
-            "group_by": true
-          },
-          {
-            "name": "Description",
-            "label": "Description",
-            "show": true,
-            "group_by": false
-          }
-        ]
+        "sort_field": "Reference"
       },
       {
-        "name": "Ingenieria_Compras",
-        "sort_field": "Reference",
-        "sort_asc": true,
-        "filter_string": "",
-        "group_symbols": true,
         "exclude_dnp": false,
-        "include_excluded_from_bom": false,
         "fields_ordered": [
           {
-            "name": "${ITEM_NUMBER}",
+            "group_by": false,
             "label": "#",
-            "show": true,
-            "group_by": false
+            "name": "${ITEM_NUMBER}",
+            "show": true
           },
           {
-            "name": "${QUANTITY}",
+            "group_by": false,
             "label": "Qty",
-            "show": true,
-            "group_by": false
+            "name": "${QUANTITY}",
+            "show": true
           },
           {
-            "name": "Reference",
+            "group_by": false,
             "label": "Reference",
-            "show": true,
-            "group_by": false
+            "name": "Reference",
+            "show": true
           },
           {
-            "name": "Value",
+            "group_by": true,
             "label": "Value",
-            "show": true,
-            "group_by": true
+            "name": "Value",
+            "show": true
           },
           {
-            "name": "Footprint",
+            "group_by": true,
             "label": "Footprint",
-            "show": true,
-            "group_by": true
+            "name": "Footprint",
+            "show": true
           },
           {
-            "name": "Manufacturer",
+            "group_by": false,
             "label": "Manufacturer",
-            "show": true,
-            "group_by": false
+            "name": "Manufacturer",
+            "show": true
           },
           {
-            "name": "Mfg Part #",
+            "group_by": true,
             "label": "Mfg Part #",
-            "show": true,
-            "group_by": true
+            "name": "Mfg Part #",
+            "show": true
           },
           {
-            "name": "LCSC Part #",
+            "group_by": false,
             "label": "LCSC Part #",
-            "show": true,
-            "group_by": false
+            "name": "LCSC Part #",
+            "show": true
           },
           {
-            "name": "Supplier",
+            "group_by": false,
             "label": "Supplier",
-            "show": true,
-            "group_by": false
+            "name": "Supplier",
+            "show": true
           },
           {
-            "name": "Tol",
+            "group_by": false,
             "label": "Tol",
-            "show": true,
-            "group_by": false
+            "name": "Tol",
+            "show": true
           },
           {
-            "name": "TC",
+            "group_by": false,
             "label": "TC",
-            "show": true,
-            "group_by": false
+            "name": "TC",
+            "show": true
           },
           {
-            "name": "Voltage",
+            "group_by": false,
             "label": "Voltage",
-            "show": true,
-            "group_by": false
+            "name": "Voltage",
+            "show": true
           },
           {
-            "name": "Current",
+            "group_by": false,
             "label": "Current",
-            "show": true,
-            "group_by": false
+            "name": "Current",
+            "show": true
           },
           {
-            "name": "Power",
+            "group_by": false,
             "label": "Power",
-            "show": true,
-            "group_by": false
+            "name": "Power",
+            "show": true
           },
           {
-            "name": "Cost",
+            "group_by": false,
             "label": "Cost",
-            "show": true,
-            "group_by": false
+            "name": "Cost",
+            "show": true
           },
           {
-            "name": "${DNP}",
+            "group_by": true,
             "label": "DNP",
-            "show": true,
-            "group_by": true
+            "name": "${DNP}",
+            "show": true
           },
           {
-            "name": "Description",
+            "group_by": false,
             "label": "Description",
-            "show": true,
-            "group_by": false
+            "name": "Description",
+            "show": true
           }
-        ]
+        ],
+        "filter_string": "",
+        "group_symbols": true,
+        "include_excluded_from_bom": false,
+        "name": "Ingenieria_Compras",
+        "sort_asc": true,
+        "sort_field": "Reference"
       }
     ],
     "bom_settings": {
@@ -1170,6 +1282,38 @@
       "sort_field": "Footprint"
     },
     "bus_aliases": {
+      "GPS": [
+        "GPS_TX",
+        "GPS_RX",
+        "GPS_PPS"
+      ],
+      "I2C_EXT": [
+        "BARO_SCL",
+        "BARO_SDA"
+      ],
+      "IND": [
+        "LED_STATUS",
+        "LED_ERROR",
+        "BUZZER"
+      ],
+      "LINK": [
+        "LINK_SCK",
+        "LINK_MOSI",
+        "LINK_MISO",
+        "LINK_CS",
+        "LINK_IRQ",
+        "NRST_F4"
+      ],
+      "MTR": [
+        "MTR1",
+        "MTR2",
+        "MTR3",
+        "MTR4"
+      ],
+      "RC": [
+        "RC_TX",
+        "RC_RX"
+      ],
       "SDIO_SD": [
         "SD_CLK",
         "SD_CMD",
@@ -1177,6 +1321,22 @@
         "SD_D1",
         "SD_D2",
         "SD_D3"
+      ],
+      "SENSORES": [
+        "IMU_SCK",
+        "IMU_MOSI",
+        "IMU_MISO",
+        "IMU_CS",
+        "IMU_INT",
+        "BARO_INT"
+      ],
+      "USB": [
+        "USB_DP",
+        "USB_DN"
+      ],
+      "VTX": [
+        "VTX_TX",
+        "VTX_RX"
       ]
     },
     "connection_grid_size": 50.0,
@@ -1188,53 +1348,53 @@
       "field_names": [
         {
           "name": "Manufacturer",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Mfg Part #",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "LCSC Part #",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Supplier",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Tol",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "TC",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Power",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Voltage",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Current",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Cost",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         }
       ],
       "hop_over_size_choice": 0,
@@ -1326,11 +1486,11 @@
   "text_variables": {
     "AUTHOR": "Sebastian Jaimes",
     "COMPANY": "SEBASTIAN_JAIMES S.A.C",
-    "REVIEW": "Sebastian Jaimes",
-    "TITLE": "DNC",
-    "REVISION": "P1",
+    "ISSUE_DATE": "2024-10-27",
     "PART_NUMBER": "DNC-H-001",
-    "ISSUE_DATE": "2024-10-27"
+    "REVIEW": "Sebastian Jaimes",
+    "REVISION": "P1",
+    "TITLE": "DNC"
   },
   "tuning_profiles": {
     "meta": {
