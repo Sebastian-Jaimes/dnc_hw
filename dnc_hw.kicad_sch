@@ -78,6 +78,12 @@
 		(uuid "745e0d54-c20c-4805-b9ce-f1dba4997ac8")
 	)
 	(junction
+		(at 68.58 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be3ae13d-784e-4ae9-9b3d-7304872c58d0")
+	)
+	(junction
 		(at 68.58 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -335,7 +341,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 78.74) (xy 68.58 109.22)
+			(xy 68.58 78.74) (xy 68.58 107.95)
 		)
 		(stroke
 			(width 0)
@@ -485,7 +491,7 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 109.22) (xy 120.65 109.22)
+			(xy 68.58 107.95) (xy 120.65 107.95)
 		)
 		(stroke
 			(width 0)
@@ -582,6 +588,16 @@
 			(type default)
 		)
 		(uuid "b8971aa4-e320-4a59-b780-3aa444f5d28d")
+	)
+	(wire
+		(pts
+			(xy 68.58 107.95) (xy 68.58 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb17eb0b-ccf5-4dc6-8ffc-8c25d4c533e0")
 	)
 	(wire
 		(pts
@@ -1539,7 +1555,7 @@
 			)
 		)
 		(pin "3V3_SYS" input
-			(at 120.65 109.22 180)
+			(at 120.65 107.95 180)
 			(uuid "b72c49b1-352d-4cb6-b73d-0bc897e17634")
 			(effects
 				(font

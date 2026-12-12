@@ -1292,28 +1292,6 @@
 					)
 				)
 			)
-			(property "ki_keywords" "EMI filter ESD protection TVS SD card LCD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*WSON*12*1.35mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
 			(property "Manufacturer" ""
 				(at 0 0 0)
 				(show_name no)
@@ -1414,6 +1392,28 @@
 				)
 			)
 			(property "Tol" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "EMI filter ESD protection TVS SD card LCD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*WSON*12*1.35mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
