@@ -1454,39 +1454,39 @@
     ],
     [
       "ddc70cc0-d8aa-4c3d-a131-e13d880b03f2",
-      "STM32F405"
+      "mcu-f405"
     ],
     [
       "6aca0810-46ed-4e55-b6f9-564a2498f8e7",
-      "STM32G0B1"
+      "mcu-g0b1"
     ],
     [
       "4030dd44-6a5a-49c9-b125-91f17e6edaee",
-      "USB_POWER_IN"
+      "power-input-usb"
     ],
     [
       "df8dd51f-1e12-498a-8bd1-b79cac3ffc30",
-      "PMS"
+      "power-management"
     ],
     [
       "16b7fe8e-042e-4230-94b6-bdf3f83dd8c6",
-      "Indicadores"
+      "indicators"
     ],
     [
       "c2feebfa-76d2-4384-8f17-d18418211e87",
-      "MicroSD"
+      "microsd"
     ],
     [
       "d7757f75-c34c-4505-bdbd-a87a5b24a51e",
-      "Interfaz"
+      "interface-f405"
     ],
     [
       "18620967-b01e-4bf5-b906-54a6ad8f63f3",
-      "ESC"
+      "esc"
     ],
     [
       "c7e61742-03fb-4f4f-aef3-37e8cfb255c2",
-      "Sensores"
+      "sensors"
     ]
   ],
   "text_variables": {

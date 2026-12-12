@@ -677,7 +677,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "16b7fe8e-042e-4230-94b6-bdf3f83dd8c6")
-		(property "Sheetname" "Indicadores"
+		(property "Sheetname" "indicators"
 			(at 36.83 119.9384 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -688,7 +688,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/Indicadores.kicad_sch"
+		(property "Sheetfile" "sheets/indicators.kicad_sch"
 			(at 36.83 131.3946 0)
 			(hide yes)
 			(show_name no)
@@ -754,7 +754,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "18620967-b01e-4bf5-b906-54a6ad8f63f3")
-		(property "Sheetname" "ESC"
+		(property "Sheetname" "esc"
 			(at 36.83 72.9484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -765,7 +765,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/ESC.kicad_sch"
+		(property "Sheetfile" "sheets/esc.kicad_sch"
 			(at 36.83 84.4046 0)
 			(hide yes)
 			(show_name no)
@@ -831,7 +831,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "4030dd44-6a5a-49c9-b125-91f17e6edaee")
-		(property "Sheetname" "USB_POWER_IN"
+		(property "Sheetname" "power-input-usb"
 			(at 36.83 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -842,7 +842,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/USB_POWER_IN.kicad_sch"
+		(property "Sheetfile" "sheets/power-input-usb.kicad_sch"
 			(at 36.83 61.5446 0)
 			(hide yes)
 			(show_name no)
@@ -898,7 +898,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "6aca0810-46ed-4e55-b6f9-564a2498f8e7")
-		(property "Sheetname" "STM32G0B1"
+		(property "Sheetname" "mcu-g0b1"
 			(at 185.42 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -909,7 +909,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/STM32G0B1.kicad_sch"
+		(property "Sheetfile" "sheets/mcu-g0b1.kicad_sch"
 			(at 185.42 158.0646 0)
 			(hide yes)
 			(show_name no)
@@ -995,7 +995,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c2feebfa-76d2-4384-8f17-d18418211e87")
-		(property "Sheetname" "MicroSD"
+		(property "Sheetname" "microsd"
 			(at 36.83 105.9684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1006,7 +1006,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/MicroSD.kicad_sch"
+		(property "Sheetfile" "sheets/microsd.kicad_sch"
 			(at 36.83 114.8846 0)
 			(hide yes)
 			(show_name no)
@@ -1062,7 +1062,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "c7e61742-03fb-4f4f-aef3-37e8cfb255c2")
-		(property "Sheetname" "Sensores"
+		(property "Sheetname" "sensors"
 			(at 36.83 89.4584 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1073,7 +1073,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/Sensores.kicad_sch"
+		(property "Sheetfile" "sheets/sensors.kicad_sch"
 			(at 36.83 100.9146 0)
 			(hide yes)
 			(show_name no)
@@ -1139,7 +1139,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "d7757f75-c34c-4505-bdbd-a87a5b24a51e")
-		(property "Sheetname" "Interfaz"
+		(property "Sheetname" "interface-f405"
 			(at 36.83 136.4484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1150,7 +1150,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/Interfaz.kicad_sch"
+		(property "Sheetfile" "sheets/interface-f405.kicad_sch"
 			(at 36.83 158.0646 0)
 			(hide yes)
 			(show_name no)
@@ -1256,7 +1256,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ddc70cc0-d8aa-4c3d-a131-e13d880b03f2")
-		(property "Sheetname" "STM32F405"
+		(property "Sheetname" "mcu-f405"
 			(at 120.65 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1267,7 +1267,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/STM32F405.kicad_sch"
+		(property "Sheetfile" "sheets/mcu-f405.kicad_sch"
 			(at 120.65 158.0646 0)
 			(hide yes)
 			(show_name no)
@@ -1433,7 +1433,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "df8dd51f-1e12-498a-8bd1-b79cac3ffc30")
-		(property "Sheetname" "PMS"
+		(property "Sheetname" "power-management"
 			(at 74.93 52.6284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1444,7 +1444,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/POWER_MANAGEMENT_SYSTEM.kicad_sch"
+		(property "Sheetfile" "sheets/power-management.kicad_sch"
 			(at 74.93 69.1646 0)
 			(hide yes)
 			(show_name no)
