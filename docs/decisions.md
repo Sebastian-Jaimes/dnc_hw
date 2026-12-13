@@ -6,6 +6,7 @@ Una línea por decisión; la más reciente arriba. Decisiones anteriores al 2026
 
 | Fecha | Decisión | Por qué |
 |---|---|---|
+| 2026-12-12 | Flasheo del F405 por SWD (J1); sin botón BOOT ni DFU por hardware. BOOT1 con R8 a 3V3 montada y R9 a GND sin montar; para habilitar DFU basta montar R9, quitar R8 y llevar BOOT0 a 3V3 | SWD es la vía de desarrollo y recuperación; la placa no necesita un pulsador más |
 | 2026-12-12 | Rieles visibles en la jerarquía: puerto jerárquico en el borde superior de cada hoja + etiqueta local; sin símbolos de potencia globales salvo GND | Trazabilidad de la energía en PDF e impreso |
 | 2026-12-12 | Hoja raíz con un bus por interfaz (alias de bus) | Esquema legible; los nombres de red no cambian |
 | 2026-12-12 | Enlace SPI F405↔G0B1 (PB12–PB15 ↔ PA4–PA7) con LINK_IRQ y NRST_F4 | Pinout validado en CubeMX |
