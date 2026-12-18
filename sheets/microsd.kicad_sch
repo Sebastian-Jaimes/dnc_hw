@@ -3672,7 +3672,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd6f002-q1.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd6f002.pdf"
 			(at 143.51 127 0)
 			(hide yes)
 			(show_name no)
@@ -3683,7 +3683,7 @@
 				)
 			)
 		)
-		(property "Description" "6-channel EMI filter (Pi C-R-C, 100 Ohm, 34 pF) with ESD protection, WSON-12 DSV 3x1.35mm"
+		(property "Description" "FILTER RC(PI) 100 OHMS ESD SMD"
 			(at 139.7 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3705,7 +3705,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" "TPD6F002QDSVRQ1"
+		(property "Mfg Part #" "TPD6F002DSVR"
 			(at 139.7 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3716,7 +3716,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2860634"
+		(property "LCSC Part #" "C527678"
 			(at 139.7 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3738,7 +3738,7 @@
 				)
 			)
 		)
-		(property "Cost" "0.47"
+		(property "Cost" "0.424"
 			(at 139.7 110.49 0)
 			(hide yes)
 			(show_name no)

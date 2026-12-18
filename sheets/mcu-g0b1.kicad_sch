@@ -10034,7 +10034,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10045,7 +10045,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "8.0036"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
