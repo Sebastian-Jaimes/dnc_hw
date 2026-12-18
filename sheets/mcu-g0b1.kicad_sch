@@ -8792,7 +8792,7 @@
 				)
 			)
 		)
-		(property "Value" "FCM1608"
+		(property "Value" "600R@100MHz"
 			(at 156.1592 24.13 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8813,7 +8813,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6383/FCM%20Series.pdf"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=BLM18AG601SN1D"
 			(at 156.21 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8824,7 +8824,7 @@
 				)
 			)
 		)
-		(property "Description" "600 OHMS @ 100 MHZ 1 POWER, SIGN"
+		(property "Description" "FERRITE BEAD 600 OHM 0603 1LN"
 			(at 156.21 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8835,7 +8835,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TAI-TECH Advanced Electronics Co., Ltd."
+		(property "Current" "500mA"
 			(at 156.21 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8846,7 +8846,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" " FCM1608KF-601T03"
+		(property "Cost" "0.0095"
 			(at 156.21 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8857,7 +8857,51 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C141723"
+		(property "Voltage" ""
+			(at 156.21 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 156.21 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 156.21 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "BLM18AG601SN1D"
+			(at 156.21 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C19330"
 			(at 156.21 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8888,7 +8932,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±25%"
 			(at 156.21 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)

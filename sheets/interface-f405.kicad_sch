@@ -4777,7 +4777,7 @@
 				)
 			)
 		)
-		(property "Value" "Ferrite"
+		(property "Value" "600R@100MHz"
 			(at 96.4692 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4787,7 +4787,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_1206_3216Metric"
 			(at 96.52 136.398 90)
 			(hide yes)
 			(show_name no)
@@ -4798,7 +4798,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=BLM31KN601SN1L"
 			(at 96.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4809,7 +4809,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FERRITE BEAD 600 OHM 1206 1LN"
 			(at 96.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4820,7 +4820,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata Electronics"
 			(at 96.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4831,7 +4831,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "BLM31KN601SN1L"
 			(at 96.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4842,7 +4842,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C668306"
 			(at 96.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4873,7 +4873,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±25%"
 			(at 96.52 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4905,7 +4905,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 96.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4916,7 +4916,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.7449"
 			(at 96.52 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4937,7 +4937,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "2.9A"
 			(at 96.52 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)

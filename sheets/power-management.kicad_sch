@@ -6537,7 +6537,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "B5819W"
+		(property "Value" "PMEG4010"
 			(at 236.22 68.8974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6548,7 +6548,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6559,7 +6559,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.nexperia.com/products/diodes/schottky-diodes-and-rectifiers/schottky-diodes-and-rectifiers-if-1-a/series/PMEG4010CEH-PMEG4010CEJ.html"
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6570,7 +6570,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode, filled shape"
+		(property "Description" "DIODE SCHOTTKY 40V 1A SOD123F"
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6581,7 +6581,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Nexperia USA Inc."
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6592,7 +6592,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "PMEG4010CEH,115"
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6603,7 +6603,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C193342"
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6614,7 +6614,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6625,7 +6625,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.134"
 			(at 238.76 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6636,7 +6636,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "40V"
 			(at 238.76 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6646,7 +6646,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "1A"
 			(at 238.76 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8670,7 +8670,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMB"
 			(at 82.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8681,7 +8681,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/88884/ssb43l.pdf"
 			(at 82.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8692,7 +8692,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode, filled shape"
+		(property "Description" "DIODE SCHOTTKY 40V 4A DO214AA"
 			(at 82.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8703,7 +8703,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Vishay General Semiconductor - Diodes Division"
 			(at 82.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8714,7 +8714,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "SSB44-E3/52T"
 			(at 82.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8725,7 +8725,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C466999"
 			(at 82.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8736,7 +8736,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 82.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8747,7 +8747,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.2174"
 			(at 82.55 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8758,7 +8758,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "40V"
 			(at 82.55 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8768,7 +8768,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "4A"
 			(at 82.55 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10400,7 +10400,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SJ_Power:TDK_VLS3012HBX"
 			(at 149.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10411,7 +10411,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_vls3012hbx_en.pdf"
 			(at 149.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10422,7 +10422,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "FIXED IND 2.2UH 2.84A 106 MOHM SMD"
 			(at 149.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10433,7 +10433,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "TDK Corporation"
 			(at 149.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10444,7 +10444,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "VLS3012HBX-2R2M"
 			(at 149.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10455,7 +10455,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C404494"
 			(at 149.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10466,7 +10466,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 149.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10477,7 +10477,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.1457"
 			(at 149.86 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10498,7 +10498,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "2.84A"
 			(at 149.86 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10528,7 +10528,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±20%"
 			(at 149.86 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10575,7 +10575,7 @@
 				)
 			)
 		)
-		(property "Value" "1000hm@100Mhz"
+		(property "Value" "600R@100MHz"
 			(at 154.9019 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10585,7 +10585,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 154.94 163.068 90)
 			(hide yes)
 			(show_name no)
@@ -10596,7 +10596,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=BLM18AG601SN1D"
 			(at 154.94 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10607,7 +10607,7 @@
 				)
 			)
 		)
-		(property "Description" "Ferrite bead, small symbol"
+		(property "Description" "FERRITE BEAD 600 OHM 0603 1LN"
 			(at 154.94 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10618,7 +10618,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata Electronics"
 			(at 154.94 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10629,7 +10629,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "BLM18AG601SN1D"
 			(at 154.94 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10640,7 +10640,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C19330"
 			(at 154.94 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10651,7 +10651,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 154.94 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10662,7 +10662,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0095"
 			(at 154.94 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -10683,7 +10683,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "500mA"
 			(at 154.94 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10713,7 +10713,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±25%"
 			(at 154.94 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10848,7 +10848,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_TDK_VLS6045EX_VLS6045AF"
 			(at 204.47 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10859,7 +10859,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/inductor/inductor/smd/catalog/inductor_commercial_power_vls6045ex_en.pdf"
 			(at 204.47 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10870,7 +10870,117 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "FIXED IND 6.8UH 3.6A 36 MOHM SMD"
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current" "3.6A"
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" "0.1383"
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C415364"
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "VLS6045EX-6R8M"
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK Corporation"
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tol" "±20%"
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" ""
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TC" ""
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 204.47 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
 			(at 204.47 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13721,7 +13831,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13732,7 +13842,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30891.pdf"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13743,7 +13853,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode, filled shape"
+		(property "Description" "DIODE SCHOTTKY 40V 3A SMA"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13754,7 +13864,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Diodes Incorporated"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13765,7 +13875,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "B340A-13-F"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13776,7 +13886,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C85098"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13787,7 +13897,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13798,7 +13908,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0801"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13809,7 +13919,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "40V"
 			(at 198.12 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13819,7 +13929,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "3A"
 			(at 198.12 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
