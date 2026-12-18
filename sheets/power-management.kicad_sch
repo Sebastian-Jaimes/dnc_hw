@@ -9426,7 +9426,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/bf4ed80d93eda3bacf37967ce1d2662b.pdf?productCode=C98733"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9437,7 +9437,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "XT60 MALE CONNECTOR 2POS 35A"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9448,7 +9448,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Changzhou Amass Electronics"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9459,7 +9459,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "XT60-M"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9470,7 +9470,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C98733"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9481,7 +9481,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9492,7 +9492,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.3508"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9503,7 +9503,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "500V"
 			(at 20.32 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9513,7 +9513,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "35A"
 			(at 20.32 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)

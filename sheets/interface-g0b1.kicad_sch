@@ -3545,7 +3545,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal"
 			(at 120.65 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3556,7 +3556,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf"
 			(at 120.65 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3567,7 +3567,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "CONN HEADER SMD R/A 6POS 1.25MM"
 			(at 120.65 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3578,7 +3578,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "JST Sales America Inc."
 			(at 120.65 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3589,7 +3589,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "SM06B-GHS-TB(LF)(SN)"
 			(at 120.65 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3600,7 +3600,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C133065"
 			(at 120.65 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3641,7 +3641,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 120.65 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3652,7 +3652,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.2625"
 			(at 120.65 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3663,7 +3663,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "50V"
 			(at 120.65 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3673,7 +3673,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "1A"
 			(at 120.65 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,7 +5754,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal"
 			(at 186.69 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5765,7 +5765,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf"
 			(at 186.69 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5776,7 +5776,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "CONN HEADER SMD R/A 6POS 1.25MM"
 			(at 186.69 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5787,7 +5787,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "JST Sales America Inc."
 			(at 186.69 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5798,7 +5798,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "SM06B-GHS-TB(LF)(SN)"
 			(at 186.69 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5809,7 +5809,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C133065"
 			(at 186.69 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5850,7 +5850,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 186.69 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5861,7 +5861,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.2625"
 			(at 186.69 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5872,7 +5872,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "50V"
 			(at 186.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5882,7 +5882,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "1A"
 			(at 186.69 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6222,7 +6222,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6233,7 +6233,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6244,7 +6244,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "CONN HEADER SMD R/A 6POS 1.25MM"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6255,7 +6255,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "JST Sales America Inc."
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6266,7 +6266,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "SM06B-GHS-TB(LF)(SN)"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6277,7 +6277,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C133065"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6318,7 +6318,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6329,7 +6329,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.2625"
 			(at 233.68 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6340,7 +6340,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "50V"
 			(at 233.68 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6350,7 +6350,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "1A"
 			(at 233.68 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)

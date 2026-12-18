@@ -6,6 +6,8 @@ Una línea por decisión; la más reciente arriba. Decisiones anteriores al 2026
 
 | Fecha | Decisión | Por qué |
 |---|---|---|
+| 2026-12-18 | Excepción a la regla de −40 °C en conectores estándar de drones: JST-GH (J9, J31–J33) y JST-SH (J8) de −25 a 85 °C; XT60 (J6) de −20 a 120 °C | Son el estándar de facto (Pixhawk, DJI, LiPo) y los periféricos traen esos cables; no hay equivalente compatible a −40 °C |
+| 2026-12-18 | J8 con pinout DJI (1 VBAT, 2 GND, 3 TX FC, 4 RX FC, 5 GND, 6 sin conectar) en JST-SH de 6 pines; VTX aún no elegido | Compatible con DJI O3/O4 (manual del O3). Walksnail no encaja (pines 5–6 son USB). Confirmar SH frente a GH al elegir el VTX |
 | 2026-12-18 | U2 pasa a STM32G0B1RBT6 (128 KB de flash; mismo pinout que la RET6) | La RET6 (512 KB) no tiene stock en LCSC; el firmware del G0B1 debe caber en 128 KB |
 | 2026-12-18 | U8 con TPD6F002DSVR (−40 a 85 °C) en lugar de la versión automotriz Q1 | Cumple el rango industrial del proyecto; misma función y encapsulado; más stock y menor costo |
 | 2026-12-18 | C28 (bulk de entrada, VIN_RAW) con Rubycon 35PHV470M10X16.5: híbrido de polímero, 470 µF / 35 V, ESR 11 mΩ, 2,9 A de rizado, 135 °C. Alternativa: Chemi-Con EMZS350ARA471MHA0G (8 × 10,5 mm) si falta altura | ESR cercana a la óptima para amortiguar la resonancia con los cables de batería (√(L/C) ≈ 18 mΩ) y margen de rizado frente a los ESC |
