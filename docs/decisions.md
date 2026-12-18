@@ -6,6 +6,8 @@ Una línea por decisión; la más reciente arriba. Decisiones anteriores al 2026
 
 | Fecha | Decisión | Por qué |
 |---|---|---|
+| 2026-12-18 | U2 pasa a STM32G0B1RBT6 (128 KB de flash; mismo pinout que la RET6) | La RET6 (512 KB) no tiene stock en LCSC; el firmware del G0B1 debe caber en 128 KB |
+| 2026-12-18 | U8 con TPD6F002DSVR (−40 a 85 °C) en lugar de la versión automotriz Q1 | Cumple el rango industrial del proyecto; misma función y encapsulado; más stock y menor costo |
 | 2026-12-18 | C28 (bulk de entrada, VIN_RAW) con Rubycon 35PHV470M10X16.5: híbrido de polímero, 470 µF / 35 V, ESR 11 mΩ, 2,9 A de rizado, 135 °C. Alternativa: Chemi-Con EMZS350ARA471MHA0G (8 × 10,5 mm) si falta altura | ESR cercana a la óptima para amortiguar la resonancia con los cables de batería (√(L/C) ≈ 18 mΩ) y margen de rizado frente a los ESC |
 | 2026-12-18 | La PCB toma la forma de la top plate del ZMR250 y va montada dentro del frame, sobre los separadores; contorno, agujeros y alturas por definir en el diseño de la PCB | Área suficiente para XT60, pads de ESC y C28; protege la electrónica dentro de la estructura |
 | 2026-12-18 | LSE (Y2, Y4; sin montar) con ECS-.327-6-34RR-TR (32,768 kHz, CL 6 pF, ESR ≤40 kΩ, 3215) y cargas de 6,8 pF C0G 0603 | Compatible con el F405 según AN2867 (tabla 7): gm crítico 0,36 µA/V frente a 0,56 µA/V; mayor margen de arranque que las opciones de 50 kΩ |

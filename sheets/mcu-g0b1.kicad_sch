@@ -1283,7 +1283,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MCU_ST_STM32G0:STM32G0B1RETx"
+		(symbol "MCU_ST_STM32G0:STM32G0B1RBTx"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1300,7 +1300,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "STM32G0B1RETx"
+			(property "Value" "STM32G0B1RBTx"
 				(at 5.08 46.99 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1323,7 +1323,7 @@
 					(justify right)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g0b1re.pdf"
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g0b1rb.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1334,7 +1334,7 @@
 					)
 				)
 			)
-			(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 512KB flash, 144KB RAM, 64 MHz, 1.7-3.6V, 60 GPIO, LQFP64"
+			(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 128KB flash, 144KB RAM, 64 MHz, 1.7-3.6V, 60 GPIO, LQFP64"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1367,7 +1367,7 @@
 					)
 				)
 			)
-			(symbol "STM32G0B1RETx_0_1"
+			(symbol "STM32G0B1RBTx_0_1"
 				(rectangle
 					(start -25.4 -45.72)
 					(end 25.4 45.72)
@@ -1380,7 +1380,7 @@
 					)
 				)
 			)
-			(symbol "STM32G0B1RETx_1_1"
+			(symbol "STM32G0B1RBTx_1_1"
 				(pin bidirectional line
 					(at -27.94 -27.94 0)
 					(length 2.54)
@@ -9882,7 +9882,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MCU_ST_STM32G0:STM32G0B1RETx")
+		(lib_id "MCU_ST_STM32G0:STM32G0B1RBTx")
 		(at 147.32 107.95 0)
 		(unit 1)
 		(body_style 1)
@@ -9927,7 +9927,7 @@
 				(justify right)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g0b1re.pdf"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g0b1rb.pdf"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9938,7 +9938,7 @@
 				)
 			)
 		)
-		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 512KB flash, 144KB RAM, 64 MHz, 1.7-3.6V, 60 GPIO, LQFP64"
+		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 128KB flash, 144KB RAM, 64 MHz, 1.7-3.6V, 60 GPIO, LQFP64"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9960,7 +9960,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" "STM32G0B1RET6"
+		(property "Mfg Part #" "STM32G0B1RBT6"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9971,7 +9971,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C2829307"
+		(property "LCSC Part #" "C5143679"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -10045,7 +10045,7 @@
 				)
 			)
 		)
-		(property "Cost" "8.0036"
+		(property "Cost" "3.9302"
 			(at 147.32 107.95 0)
 			(hide yes)
 			(show_name no)
