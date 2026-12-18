@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${TITLE}")
-		(date "2024-10-27")
+		(date "2026-12-12")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -2693,7 +2693,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 122.8852 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -2704,7 +2704,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 121.92 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2715,7 +2715,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 121.92 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2726,7 +2726,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 121.92 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2737,7 +2737,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 121.92 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2748,7 +2748,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 121.92 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -2761,6 +2761,53 @@
 		)
 		(property "TC" "X7R"
 			(at 125.73 140.9699 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 125.73 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 125.73 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 125.73 140.9699 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 125.73 140.9699 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2780,8 +2827,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 121.92 138.43 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3992,7 +4040,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.334 96.774 90)
 			(hide yes)
 			(show_name no)
@@ -4003,7 +4051,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-07220RL"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4014,7 +4062,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 220 OHM 1% 1/10W 0603"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4025,7 +4073,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4036,7 +4084,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-07220RL"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4047,7 +4095,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C107696"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4058,7 +4106,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4069,7 +4117,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.002"
 			(at 132.08 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4080,7 +4128,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 132.08 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4100,7 +4148,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 132.08 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4110,7 +4158,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 132.08 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4120,7 +4168,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 132.08 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5174,7 +5222,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.334 106.934 90)
 			(hide yes)
 			(show_name no)
@@ -5185,7 +5233,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-07220RL"
 			(at 132.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5196,7 +5244,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 220 OHM 1% 1/10W 0603"
 			(at 132.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5207,7 +5255,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 132.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5218,7 +5266,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-07220RL"
 			(at 132.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5229,7 +5277,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C107696"
 			(at 132.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5240,7 +5288,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 132.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5251,7 +5299,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.002"
 			(at 132.08 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5262,7 +5310,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 132.08 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5282,7 +5330,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 132.08 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5292,7 +5340,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 132.08 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5302,7 +5350,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 132.08 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6093,7 +6141,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.334 101.854 90)
 			(hide yes)
 			(show_name no)
@@ -6104,7 +6152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-07220RL"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6115,7 +6163,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 220 OHM 1% 1/10W 0603"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6126,7 +6174,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6137,7 +6185,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-07220RL"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6148,7 +6196,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C107696"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6159,7 +6207,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6170,7 +6218,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.002"
 			(at 132.08 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6181,7 +6229,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 132.08 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6201,7 +6249,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 132.08 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6211,7 +6259,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 132.08 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6221,7 +6269,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 132.08 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6277,7 +6325,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.334 112.014 90)
 			(hide yes)
 			(show_name no)
@@ -6288,7 +6336,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-07220RL"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6299,7 +6347,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 220 OHM 1% 1/10W 0603"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6310,7 +6358,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6321,7 +6369,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-07220RL"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6332,7 +6380,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C107696"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6343,7 +6391,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6354,7 +6402,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.002"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -6365,7 +6413,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 132.08 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6385,7 +6433,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 132.08 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6395,7 +6443,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 132.08 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6405,7 +6453,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 132.08 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)

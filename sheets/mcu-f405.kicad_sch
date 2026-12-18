@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${TITLE}")
-		(date "2024-10-27")
+		(date "2026-12-12")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -5784,7 +5784,7 @@
 		)
 		(uuid "26991248-ff53-4366-a8f0-b3f8a09576f4")
 	)
-	(hierarchical_label "{I2C_EXT}"
+	(hierarchical_label "{I2C1}"
 		(shape bidirectional)
 		(at 195.58 137.16 0)
 		(effects
@@ -5976,7 +5976,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD (CL)"
+		(property "Value" "27pF"
 			(at 68.58 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5986,7 +5986,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 72.39 94.2848 0)
 			(hide yes)
 			(show_name no)
@@ -5997,7 +5997,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10C270JB8NNN.do"
 			(at 68.58 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6008,7 +6008,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 27PF 50V C0G/NP0 0603"
 			(at 68.58 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6019,7 +6019,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 68.58 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6030,7 +6030,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CL10C270JB8NNNC"
 			(at 68.58 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6041,7 +6041,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C1656"
 			(at 68.58 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6052,8 +6052,9 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "C0G, NP0"
 			(at 68.58 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6072,17 +6073,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
-			(at 68.58 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
+		(property "Tol" "±5%"
 			(at 68.58 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6093,7 +6084,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Supplier" "LCSC"
 			(at 68.58 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -6104,8 +6095,20 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Cost" "0.0125"
 			(at 68.58 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 68.58 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6418,7 +6421,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 74.6252 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6429,7 +6432,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 73.66 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6440,7 +6443,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 73.66 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6451,7 +6454,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 73.66 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6462,7 +6465,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 73.66 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6473,7 +6476,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 73.66 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6486,6 +6489,53 @@
 		)
 		(property "TC" "X7R"
 			(at 77.47 69.8499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 77.47 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 77.47 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 77.47 69.8499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 77.47 69.8499 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6505,8 +6555,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 73.66 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6981,7 +7032,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 84.074 96.266 90)
 			(hide yes)
 			(show_name no)
@@ -6992,7 +7043,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603JR-070RL"
 			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7003,7 +7054,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 0 OHM JUMPER 1/10W 0603"
 			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7014,7 +7065,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Current" ""
 			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7025,7 +7076,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Voltage" "75V"
 			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7036,7 +7087,51 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Cost" "0.0017"
+			(at 83.82 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 83.82 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 83.82 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0603JR-070RL"
+			(at 83.82 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C95177"
 			(at 83.82 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -7057,7 +7152,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 83.82 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7067,7 +7162,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±5%"
 			(at 83.82 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7204,7 +7299,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.774 72.136 90)
 			(hide yes)
 			(show_name no)
@@ -7215,7 +7310,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0710KL"
 			(at 97.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7226,7 +7321,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 10K OHM 1% 1/10W 0603"
 			(at 97.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7237,7 +7332,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Current" ""
 			(at 97.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7248,7 +7343,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Voltage" "75V"
 			(at 97.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7259,7 +7354,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Cost" "0.0017"
 			(at 97.79 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7270,7 +7365,51 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "Supplier" "LCSC"
+			(at 97.79 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 97.79 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0603FR-0710KL"
+			(at 97.79 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C98220"
+			(at 97.79 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TC" "±100ppm/°C"
 			(at 97.79 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7280,7 +7419,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 97.79 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7290,7 +7429,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 97.79 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7406,7 +7545,7 @@
 		(fields_autoplaced yes)
 		(uuid "342f5cc6-a03d-40a2-ac86-faec1172b35b")
 		(property "Reference" "C9"
-			(at 124.46 148.5899 0)
+			(at 124.46 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7417,7 +7556,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 124.46 151.1299 0)
+			(at 124.46 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7427,7 +7566,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 121.6152 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -7438,7 +7577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/Chip_Multilayer_CAT2021_MLCC.pdf"
 			(at 120.65 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7449,7 +7588,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 2.2UF 10V X7R 0603"
 			(at 120.65 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7460,7 +7599,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata Electronics"
 			(at 120.65 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7471,7 +7610,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "GRM188R71A225KE15D"
 			(at 120.65 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7482,7 +7621,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C86018"
 			(at 120.65 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7493,8 +7632,9 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "X7R"
 			(at 120.65 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7513,17 +7653,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
-			(at 120.65 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
+		(property "Tol" "±10%"
 			(at 120.65 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7534,7 +7664,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Supplier" "LCSC"
 			(at 120.65 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7545,14 +7675,26 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Cost" "0.03"
 			(at 120.65 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 124.46 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(property "Current" ""
@@ -7818,7 +7960,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 167.3352 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7829,7 +7971,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 166.37 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7840,7 +7982,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 166.37 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7851,7 +7993,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 166.37 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7862,7 +8004,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 166.37 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7873,7 +8015,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 166.37 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7886,6 +8028,53 @@
 		)
 		(property "TC" "X7R"
 			(at 170.18 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 170.18 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 170.18 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 170.18 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 170.18 45.7199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7905,8 +8094,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 166.37 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8064,7 +8254,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 187.6552 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8075,7 +8265,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 186.69 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8086,7 +8276,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 1UF 50V X7R 0603"
 			(at 186.69 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8097,7 +8287,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 186.69 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8108,7 +8298,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB105"
 			(at 186.69 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8119,7 +8309,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C559769"
 			(at 186.69 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8132,6 +8322,53 @@
 		)
 		(property "TC" "X7R"
 			(at 190.5 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 190.5 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 190.5 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0354"
+			(at 190.5 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 190.5 45.7199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8151,8 +8388,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 186.69 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8221,7 +8459,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD (CL)"
+		(property "Value" "27pF"
 			(at 68.58 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8231,7 +8469,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 64.77 106.9848 0)
 			(hide yes)
 			(show_name no)
@@ -8242,7 +8480,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10C270JB8NNN.do"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8253,7 +8491,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 27PF 50V C0G/NP0 0603"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8264,7 +8502,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8275,7 +8513,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CL10C270JB8NNNC"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8286,7 +8524,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C1656"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8297,8 +8535,9 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "C0G, NP0"
 			(at 68.58 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8317,17 +8556,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
-			(at 68.58 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
+		(property "Tol" "±5%"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8338,7 +8567,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Supplier" "LCSC"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -8349,8 +8578,20 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Cost" "0.0125"
 			(at 68.58 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 68.58 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8419,7 +8660,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 73.914 54.864 90)
 			(hide yes)
 			(show_name no)
@@ -8430,7 +8671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0710KL"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8441,7 +8682,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 10K OHM 1% 1/10W 0603"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8452,7 +8693,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8463,7 +8704,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-0710KL"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8474,7 +8715,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C98220"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8485,7 +8726,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 74.93 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8495,7 +8736,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 74.93 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8505,7 +8746,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 74.93 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8515,7 +8756,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8526,7 +8767,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8548,7 +8789,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0017"
 			(at 74.93 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8608,7 +8849,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 96.774 82.296 90)
 			(hide yes)
 			(show_name no)
@@ -8619,7 +8860,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0710KL"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8630,7 +8871,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 10K OHM 1% 1/10W 0603"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8641,7 +8882,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8652,7 +8893,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-0710KL"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8663,7 +8904,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C98220"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8674,7 +8915,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 97.79 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8684,7 +8925,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 97.79 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8694,7 +8935,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 97.79 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8704,7 +8945,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8715,7 +8956,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8737,7 +8978,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0017"
 			(at 97.79 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8797,7 +9038,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 200.3552 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -8808,7 +9049,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 199.39 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8819,7 +9060,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 199.39 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8830,7 +9071,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 199.39 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8841,7 +9082,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 199.39 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8852,7 +9093,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 199.39 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -8865,6 +9106,53 @@
 		)
 		(property "TC" "X7R"
 			(at 203.2 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 203.2 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 203.2 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 203.2 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 203.2 45.7199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8884,8 +9172,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 199.39 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9041,7 +9330,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 84.074 106.934 90)
 			(hide yes)
 			(show_name no)
@@ -9052,7 +9341,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603JR-070RL"
 			(at 83.82 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9063,7 +9352,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 0 OHM JUMPER 1/10W 0603"
 			(at 83.82 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9074,7 +9363,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Current" ""
 			(at 83.82 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9085,7 +9374,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Voltage" "75V"
 			(at 83.82 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9096,7 +9385,51 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Cost" "0.0017"
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0603JR-070RL"
+			(at 83.82 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C95177"
 			(at 83.82 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -9117,7 +9450,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 83.82 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9127,7 +9460,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±5%"
 			(at 83.82 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9263,7 +9596,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 84.074 130.556 90)
 			(hide yes)
 			(show_name no)
@@ -9274,7 +9607,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603JR-070RL"
 			(at 83.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9285,7 +9618,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 0 OHM JUMPER 1/10W 0603"
 			(at 83.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9296,7 +9629,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Current" ""
 			(at 83.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9307,7 +9640,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Voltage" "75V"
 			(at 83.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9318,7 +9651,51 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Cost" "0.0017"
+			(at 83.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 83.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 83.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0603JR-070RL"
+			(at 83.82 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C95177"
 			(at 83.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9339,7 +9716,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 83.82 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9349,7 +9726,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±5%"
 			(at 83.82 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9408,7 +9785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 154.6352 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9419,7 +9796,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 153.67 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9430,7 +9807,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 153.67 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9441,7 +9818,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 153.67 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9452,7 +9829,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 153.67 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9463,7 +9840,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 153.67 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9476,6 +9853,53 @@
 		)
 		(property "TC" "X7R"
 			(at 157.48 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 157.48 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 157.48 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 157.48 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 157.48 45.7199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9495,8 +9919,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 153.67 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9576,7 +10001,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 141.9352 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9587,7 +10012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 140.97 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9598,7 +10023,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 140.97 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9609,7 +10034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 140.97 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9620,7 +10045,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 140.97 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9631,7 +10056,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 140.97 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9644,6 +10069,53 @@
 		)
 		(property "TC" "X7R"
 			(at 144.78 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 144.78 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 144.78 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 144.78 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 144.78 45.7199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9663,8 +10135,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 140.97 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10249,7 +10722,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD (CL)"
+		(property "Value" "6.8pF"
 			(at 68.58 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10259,7 +10732,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 72.39 128.5748 0)
 			(hide yes)
 			(show_name no)
@@ -10270,7 +10743,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10C6R8CB8NNN.do"
 			(at 68.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10281,7 +10754,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 6.8PF 50V C0G/NP0 0603"
 			(at 68.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10292,7 +10765,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 68.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10303,7 +10776,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CL10C6R8CB8NNNC"
 			(at 68.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10314,7 +10787,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C318672"
 			(at 68.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10325,8 +10798,9 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "C0G, NP0"
 			(at 68.58 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10345,17 +10819,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
-			(at 68.58 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
+		(property "Tol" "±0.25pF"
 			(at 68.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10366,7 +10830,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Supplier" "LCSC"
 			(at 68.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10377,8 +10841,20 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Cost" "0.0042"
 			(at 68.58 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 68.58 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10680,7 +11156,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 116.5352 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -10691,7 +11167,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 115.57 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10702,7 +11178,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 115.57 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10713,7 +11189,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 115.57 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10724,7 +11200,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 115.57 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10735,7 +11211,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 115.57 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -10748,6 +11224,53 @@
 		)
 		(property "TC" "X7R"
 			(at 119.38 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 119.38 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 119.38 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 119.38 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 119.38 45.7199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10767,8 +11290,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 115.57 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10848,7 +11372,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 225.044 144.526 90)
 			(hide yes)
 			(show_name no)
@@ -10859,7 +11383,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0710KL"
 			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10870,7 +11394,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 10K OHM 1% 1/10W 0603"
 			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10881,7 +11405,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Current" ""
 			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10892,7 +11416,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Voltage" "75V"
 			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10903,7 +11427,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Cost" "0.0017"
 			(at 226.06 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -10914,7 +11438,51 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "Supplier" "LCSC"
+			(at 226.06 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 226.06 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0603FR-0710KL"
+			(at 226.06 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C98220"
+			(at 226.06 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TC" "±100ppm/°C"
 			(at 226.06 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10924,7 +11492,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 226.06 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10934,7 +11502,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 226.06 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11071,7 +11639,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 103.8352 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -11082,7 +11650,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7851/1276_CL21B1.pdf"
 			(at 102.87 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11093,7 +11661,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 10UF 25V X7R 0805"
 			(at 102.87 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11104,7 +11672,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 102.87 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11115,7 +11683,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CL21B106KAYQNNE"
 			(at 102.87 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11126,7 +11694,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C3039694"
 			(at 102.87 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -11139,6 +11707,53 @@
 		)
 		(property "TC" "X7R"
 			(at 106.68 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 106.68 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 106.68 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.1022"
+			(at 106.68 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 106.68 45.7199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11158,8 +11773,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 102.87 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11395,7 +12011,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm"
 			(at 76.2 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11406,7 +12022,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ecsxtal.com/store/pdf/ECX-34RR.pdf"
 			(at 76.2 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11417,7 +12033,7 @@
 				)
 			)
 		)
-		(property "Description" "Two pin crystal"
+		(property "Description" "CRYSTAL 32.7680KHZ 6PF SMD"
 			(at 76.2 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11428,7 +12044,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "ECS Inc."
 			(at 76.2 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11439,7 +12055,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "ECS-.327-6-34RR-TR"
 			(at 76.2 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11450,7 +12066,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C435178"
 			(at 76.2 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11471,6 +12087,48 @@
 				)
 			)
 		)
+		(property "Current" ""
+			(at 76.2 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 76.2 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" "1.4429"
+			(at 76.2 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 76.2 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Power" ""
 			(at 76.2 135.89 0)
 			(show_name no)
@@ -11481,8 +12139,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±20ppm"
 			(at 76.2 135.89 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11541,7 +12200,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 239.0648 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11552,7 +12211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 240.03 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11563,7 +12222,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 240.03 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11574,7 +12233,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 240.03 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11585,7 +12244,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 240.03 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11596,7 +12255,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 240.03 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -11609,6 +12268,53 @@
 		)
 		(property "TC" "X7R"
 			(at 243.84 114.2999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Current" ""
+			(at 243.84 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 243.84 114.2999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 243.84 114.2999 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 243.84 114.2999 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11628,8 +12334,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 240.03 111.76 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11707,7 +12414,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 84.074 141.224 90)
 			(hide yes)
 			(show_name no)
@@ -11718,7 +12425,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603JR-070RL"
 			(at 83.82 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11729,7 +12436,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 0 OHM JUMPER 1/10W 0603"
 			(at 83.82 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11740,7 +12447,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Current" ""
 			(at 83.82 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11751,7 +12458,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Voltage" "75V"
 			(at 83.82 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11762,7 +12469,51 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Cost" "0.0017"
+			(at 83.82 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 83.82 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 83.82 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0603JR-070RL"
+			(at 83.82 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C95177"
 			(at 83.82 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11783,7 +12534,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 83.82 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11793,7 +12544,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±5%"
 			(at 83.82 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12009,7 +12760,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm"
 			(at 76.2 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12020,7 +12771,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://ecsxtal.com/store/pdf/ecx-53r.pdf"
 			(at 76.2 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12031,7 +12782,7 @@
 				)
 			)
 		)
-		(property "Description" "Two pin crystal"
+		(property "Description" "CRYSTAL 8.0000MHZ 18PF SMD"
 			(at 76.2 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12042,7 +12793,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "ECS Inc."
 			(at 76.2 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12053,7 +12804,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "ECS-80-18-30-JGN-TR"
 			(at 76.2 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12064,7 +12815,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C2450458"
 			(at 76.2 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12095,8 +12846,51 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±20ppm"
 			(at 76.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current" ""
+			(at 76.2 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" ""
+			(at 76.2 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" "1.4219"
+			(at 76.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 76.2 101.6 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12154,7 +12948,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 225.044 134.366 90)
 			(hide yes)
 			(show_name no)
@@ -12165,7 +12959,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0710KL"
 			(at 226.06 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12176,7 +12970,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 10K OHM 1% 1/10W 0603"
 			(at 226.06 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12187,7 +12981,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Current" ""
 			(at 226.06 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12198,7 +12992,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Voltage" "75V"
 			(at 226.06 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12209,7 +13003,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "Cost" "0.0017"
 			(at 226.06 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12220,7 +13014,51 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "Supplier" "LCSC"
+			(at 226.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 226.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0603FR-0710KL"
+			(at 226.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C98220"
+			(at 226.06 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TC" "±100ppm/°C"
 			(at 226.06 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12230,7 +13068,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 226.06 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12240,7 +13078,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 226.06 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12366,7 +13204,7 @@
 				)
 			)
 		)
-		(property "Value" "TBD (CL)"
+		(property "Value" "6.8pF"
 			(at 68.58 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12376,7 +13214,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 64.77 141.2748 0)
 			(hide yes)
 			(show_name no)
@@ -12387,7 +13225,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10C6R8CB8NNN.do"
 			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12398,7 +13236,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 6.8PF 50V C0G/NP0 0603"
 			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12409,7 +13247,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12420,7 +13258,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CL10C6R8CB8NNNC"
 			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12431,7 +13269,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C318672"
 			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12442,8 +13280,9 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "C0G, NP0"
 			(at 68.58 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12462,17 +13301,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
-			(at 68.58 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
+		(property "Tol" "±0.25pF"
 			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12483,7 +13312,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Supplier" "LCSC"
 			(at 68.58 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12494,8 +13323,20 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Cost" "0.0042"
 			(at 68.58 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 68.58 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12563,7 +13404,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 129.2352 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -12574,7 +13415,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 128.27 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12585,7 +13426,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 128.27 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12596,7 +13437,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 128.27 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12607,7 +13448,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 128.27 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12618,7 +13459,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 128.27 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -12631,6 +13472,53 @@
 		)
 		(property "TC" "X7R"
 			(at 132.08 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Current" ""
+			(at 132.08 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 132.08 45.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Cost" "0.0044"
+			(at 132.08 45.7199 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 132.08 45.7199 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12650,8 +13538,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 128.27 43.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12711,7 +13600,7 @@
 		(fields_autoplaced yes)
 		(uuid "fec15d56-f56d-4d47-938f-113dbca0ae12")
 		(property "Reference" "C7"
-			(at 109.22 148.5899 0)
+			(at 109.22 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12722,7 +13611,7 @@
 			)
 		)
 		(property "Value" "2.2uF"
-			(at 109.22 151.1299 0)
+			(at 109.22 149.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12732,7 +13621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 112.0648 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -12743,7 +13632,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/Chip_Multilayer_CAT2021_MLCC.pdf"
 			(at 113.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12754,7 +13643,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 2.2UF 10V X7R 0603"
 			(at 113.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12765,7 +13654,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata Electronics"
 			(at 113.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12776,7 +13665,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "GRM188R71A225KE15D"
 			(at 113.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12787,7 +13676,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C86018"
 			(at 113.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12798,8 +13687,9 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "X7R"
 			(at 113.03 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12818,17 +13708,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
-			(at 113.03 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" ""
+		(property "Tol" "±10%"
 			(at 113.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12839,7 +13719,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Supplier" "LCSC"
 			(at 113.03 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -12850,14 +13730,26 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Cost" "0.03"
 			(at 113.03 149.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Voltage" "10V"
+			(at 109.22 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(property "Current" ""

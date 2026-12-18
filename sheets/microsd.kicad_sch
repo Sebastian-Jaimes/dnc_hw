@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${TITLE}")
-		(date "2024-10-27")
+		(date "2026-12-12")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
@@ -2175,6 +2175,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 107.95) (xy 180.34 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "011a2697-fbb1-4933-95db-58477338ac1c")
+	)
+	(wire
+		(pts
 			(xy 97.79 92.71) (xy 97.79 93.98)
 		)
 		(stroke
@@ -2202,6 +2212,16 @@
 			(type default)
 		)
 		(uuid "1913490a-4d60-4fe5-8d57-cfdb1d35efcf")
+	)
+	(wire
+		(pts
+			(xy 160.02 102.87) (xy 180.34 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21122548-3522-466e-92d6-52f9023b4efb")
 	)
 	(wire
 		(pts
@@ -2245,26 +2265,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 105.41) (xy 160.02 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c4e3b12-bba9-4d01-88ca-882a472bcab1")
-	)
-	(wire
-		(pts
-			(xy 179.07 104.14) (xy 180.34 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c5d34a0-f510-4d49-ab62-ecd49211cfe7")
-	)
-	(wire
-		(pts
 			(xy 187.96 68.58) (xy 200.66 68.58)
 		)
 		(stroke
@@ -2272,16 +2272,6 @@
 			(type default)
 		)
 		(uuid "307dea21-95a2-42dc-bb5f-9e598fb07efe")
-	)
-	(wire
-		(pts
-			(xy 179.07 104.14) (xy 179.07 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33157786-be39-4968-8838-ca43ab2e493a")
 	)
 	(wire
 		(pts
@@ -2295,7 +2285,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 121.92) (xy 162.56 121.92)
+			(xy 180.34 120.65) (xy 162.56 120.65)
 		)
 		(stroke
 			(width 0)
@@ -2315,23 +2305,13 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 119.38) (xy 165.1 119.38)
+			(xy 180.34 118.11) (xy 165.1 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4769e4db-16a4-4223-a301-b65b4430fac2")
-	)
-	(wire
-		(pts
-			(xy 177.8 106.68) (xy 180.34 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51d5bcbf-8b7a-4f85-82b7-432e1b11c6ba")
 	)
 	(wire
 		(pts
@@ -2355,23 +2335,13 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 111.76) (xy 180.34 111.76)
+			(xy 179.07 110.49) (xy 180.34 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5b9584a5-d61d-49d8-ab4c-cdda1a09811b")
-	)
-	(wire
-		(pts
-			(xy 176.53 109.22) (xy 176.53 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "626d747b-9b3b-4554-aa72-67037a792457")
 	)
 	(wire
 		(pts
@@ -2405,7 +2375,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 121.92) (xy 162.56 115.57)
+			(xy 162.56 120.65) (xy 162.56 115.57)
 		)
 		(stroke
 			(width 0)
@@ -2505,13 +2475,13 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 106.68) (xy 177.8 105.41)
+			(xy 160.02 110.49) (xy 167.64 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a20da047-c4b4-4922-a7e2-cd2067959922")
+		(uuid "9e3e611b-7280-456e-be11-934799f1067f")
 	)
 	(wire
 		(pts
@@ -2525,33 +2495,13 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 102.87) (xy 160.02 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a410f416-4395-42f1-8c73-ccef263c0cb8")
-	)
-	(wire
-		(pts
-			(xy 167.64 114.3) (xy 167.64 110.49)
+			(xy 167.64 113.03) (xy 167.64 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a5290877-3e35-4c8f-a1c5-401f4d4ade2a")
-	)
-	(wire
-		(pts
-			(xy 176.53 109.22) (xy 180.34 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a928b67e-bc26-42cd-a08c-b6894c5bb68e")
 	)
 	(wire
 		(pts
@@ -2625,33 +2575,13 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 110.49) (xy 167.64 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8e8d269-7b8e-4b04-96f2-88f17bfa28fa")
-	)
-	(wire
-		(pts
-			(xy 165.1 119.38) (xy 165.1 113.03)
+			(xy 165.1 118.11) (xy 165.1 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d986dc38-87e5-46bf-b1cd-bc61932c360d")
-	)
-	(wire
-		(pts
-			(xy 176.53 107.95) (xy 160.02 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dee31cb0-26ca-41df-a168-206e68c005a3")
 	)
 	(wire
 		(pts
@@ -2665,7 +2595,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 114.3) (xy 167.64 114.3)
+			(xy 180.34 113.03) (xy 167.64 113.03)
 		)
 		(stroke
 			(width 0)
@@ -2682,6 +2612,16 @@
 			(type default)
 		)
 		(uuid "f2b695fe-514f-439b-88a3-ff5acdc8e955")
+	)
+	(wire
+		(pts
+			(xy 160.02 105.41) (xy 180.34 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f30945b4-5a68-4aa3-86ce-a9a17d377ee8")
 	)
 	(wire
 		(pts
@@ -2765,7 +2705,7 @@
 	)
 	(hierarchical_label "3V3_SYS"
 		(shape input)
-		(at 179.07 111.76 180)
+		(at 179.07 110.49 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2923,7 +2863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 106.426 98.044 90)
 			(hide yes)
 			(show_name no)
@@ -2934,7 +2874,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0747KL"
 			(at 105.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2945,7 +2885,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 47K OHM 1% 1/10W 0603"
 			(at 105.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2956,7 +2896,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 105.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2967,7 +2907,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-0747KL"
 			(at 105.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2978,7 +2918,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C105579"
 			(at 105.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2989,7 +2929,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 105.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3000,7 +2940,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0022"
 			(at 105.41 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3011,7 +2951,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 105.41 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3031,7 +2971,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 105.41 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3041,7 +2981,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 105.41 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3051,7 +2991,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 105.41 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3089,7 +3029,7 @@
 		(fields_autoplaced yes)
 		(uuid "21915443-7e32-4901-8f91-e7c15366013a")
 		(property "Reference" "C46"
-			(at 217.17 72.3899 0)
+			(at 217.17 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3100,7 +3040,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 217.17 74.9299 0)
+			(at 217.17 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3110,7 +3050,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 214.3252 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3121,7 +3061,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7851/1276_CL21B1.pdf"
 			(at 213.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3132,7 +3072,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 10UF 25V X7R 0805"
 			(at 213.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3143,7 +3083,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 213.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3154,7 +3094,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CL21B106KAYQNNE"
 			(at 213.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3165,7 +3105,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C3039694"
 			(at 213.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3176,8 +3116,9 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "X7R"
 			(at 217.17 74.9299 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3197,8 +3138,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 213.36 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3229,7 +3171,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 213.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3240,7 +3182,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.1022"
 			(at 213.36 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3251,14 +3193,15 @@
 				)
 			)
 		)
-		(property "Voltage" ""
-			(at 213.36 73.66 0)
+		(property "Voltage" "25V"
+			(at 217.17 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Current" ""
@@ -3320,7 +3263,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 98.806 98.044 90)
 			(hide yes)
 			(show_name no)
@@ -3331,7 +3274,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0747KL"
 			(at 97.79 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3342,7 +3285,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 47K OHM 1% 1/10W 0603"
 			(at 97.79 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3353,7 +3296,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 97.79 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3364,7 +3307,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-0747KL"
 			(at 97.79 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3375,7 +3318,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C105579"
 			(at 97.79 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3386,7 +3329,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 97.79 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3397,7 +3340,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0022"
 			(at 97.79 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3408,7 +3351,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 97.79 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3428,7 +3371,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 97.79 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3438,7 +3381,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 97.79 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3448,7 +3391,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 97.79 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3486,7 +3429,7 @@
 		(fields_autoplaced yes)
 		(uuid "3339d827-eedf-45f0-846f-e6db9bcad4c3")
 		(property "Reference" "C45"
-			(at 204.47 72.3899 0)
+			(at 204.47 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3497,7 +3440,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 204.47 74.9299 0)
+			(at 204.47 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3507,7 +3450,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 201.6252 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3518,7 +3461,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/UPY-GPHC_X7R_6_3V-TO-250V"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3529,7 +3472,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3540,7 +3483,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3551,7 +3494,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "CC0603KRX7R9BB104"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3562,7 +3505,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C14663"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3573,8 +3516,9 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "X7R"
 			(at 204.47 74.9299 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3594,8 +3538,9 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±10%"
 			(at 200.66 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3626,7 +3571,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3637,7 +3582,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0044"
 			(at 200.66 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3648,14 +3593,15 @@
 				)
 			)
 		)
-		(property "Voltage" ""
-			(at 200.66 73.66 0)
+		(property "Voltage" "50V"
+			(at 204.47 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Current" ""
@@ -3935,7 +3881,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 91.186 98.044 90)
 			(hide yes)
 			(show_name no)
@@ -3946,7 +3892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0747KL"
 			(at 90.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3957,7 +3903,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 47K OHM 1% 1/10W 0603"
 			(at 90.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3968,7 +3914,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 90.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3979,7 +3925,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-0747KL"
 			(at 90.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3990,7 +3936,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C105579"
 			(at 90.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4001,7 +3947,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 90.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4012,7 +3958,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0022"
 			(at 90.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4023,7 +3969,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 90.17 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4043,7 +3989,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 90.17 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4053,7 +3999,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 90.17 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4063,7 +4009,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 90.17 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4091,7 +4037,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 223.52 127 90)
+		(at 223.52 125.73 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4102,7 +4048,7 @@
 		(fields_autoplaced yes)
 		(uuid "970eba96-7973-4d6b-8766-cd662bae39f9")
 		(property "Reference" "#PWR073"
-			(at 229.87 127 0)
+			(at 229.87 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4113,7 +4059,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 227.33 126.9999 90)
+			(at 227.33 125.7299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4124,7 +4070,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4135,7 +4081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4146,7 +4092,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4157,7 +4103,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4168,7 +4114,7 @@
 			)
 		)
 		(property "Mfg Part #" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4179,7 +4125,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4190,7 +4136,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4201,7 +4147,7 @@
 			)
 		)
 		(property "Cost" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4212,7 +4158,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4222,7 +4168,7 @@
 			)
 		)
 		(property "Current" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4232,7 +4178,7 @@
 			)
 		)
 		(property "TC" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4242,7 +4188,7 @@
 			)
 		)
 		(property "Power" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4252,7 +4198,7 @@
 			)
 		)
 		(property "Tol" ""
-			(at 223.52 127 0)
+			(at 223.52 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4307,7 +4253,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 83.566 98.044 90)
 			(hide yes)
 			(show_name no)
@@ -4318,7 +4264,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0747KL"
 			(at 82.55 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4329,7 +4275,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 47K OHM 1% 1/10W 0603"
 			(at 82.55 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4340,7 +4286,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 82.55 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4351,7 +4297,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-0747KL"
 			(at 82.55 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4362,7 +4308,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C105579"
 			(at 82.55 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4373,7 +4319,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 82.55 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4384,7 +4330,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0022"
 			(at 82.55 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4395,7 +4341,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 82.55 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4415,7 +4361,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 82.55 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4425,7 +4371,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 82.55 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4435,7 +4381,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 82.55 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4462,7 +4408,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Micro_SD_Card")
-		(at 203.2 111.76 0)
+		(at 203.2 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4473,7 +4419,7 @@
 		(fields_autoplaced yes)
 		(uuid "a490b4bc-e7c4-4e58-8692-7fe11777ee4c")
 		(property "Reference" "J7"
-			(at 203.835 92.71 0)
+			(at 203.835 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4483,7 +4429,7 @@
 			)
 		)
 		(property "Value" "Micro_SD_Card"
-			(at 203.835 95.25 0)
+			(at 203.835 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4493,7 +4439,7 @@
 			)
 		)
 		(property "Footprint" "Connector_Card:microSD_HC_Molex_47219-2001"
-			(at 232.41 104.14 0)
+			(at 232.41 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4504,7 +4450,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/472/47219/472192001_sd.pdf?inline\\"
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4515,7 +4461,7 @@
 			)
 		)
 		(property "Description" "CONN MICRO SD CARD R/A SMD"
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4526,7 +4472,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4537,7 +4483,7 @@
 			)
 		)
 		(property "Mfg Part #" "472192001"
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4548,7 +4494,7 @@
 			)
 		)
 		(property "LCSC Part #" "C164170"
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4559,7 +4505,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4570,7 +4516,7 @@
 			)
 		)
 		(property "Cost" "0.73"
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4581,7 +4527,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4591,7 +4537,7 @@
 			)
 		)
 		(property "Current" ""
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4601,7 +4547,7 @@
 			)
 		)
 		(property "TC" ""
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4611,7 +4557,7 @@
 			)
 		)
 		(property "Power" ""
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4621,7 +4567,7 @@
 			)
 		)
 		(property "Tol" ""
-			(at 203.2 111.76 0)
+			(at 203.2 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5009,7 +4955,7 @@
 	(symbol
 		(lib_name "GND_3")
 		(lib_id "power:GND")
-		(at 180.34 116.84 270)
+		(at 180.34 115.57 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5020,7 +4966,7 @@
 		(fields_autoplaced yes)
 		(uuid "f646e884-75d1-4631-9d8e-d436868ac2c8")
 		(property "Reference" "#PWR069"
-			(at 173.99 116.84 0)
+			(at 173.99 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5031,7 +4977,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 116.8399 90)
+			(at 176.53 115.5699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5042,7 +4988,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5053,7 +4999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5064,7 +5010,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5075,7 +5021,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5086,7 +5032,7 @@
 			)
 		)
 		(property "Mfg Part #" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5097,7 +5043,7 @@
 			)
 		)
 		(property "LCSC Part #" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5108,7 +5054,7 @@
 			)
 		)
 		(property "Supplier" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5119,7 +5065,7 @@
 			)
 		)
 		(property "Cost" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5130,7 +5076,7 @@
 			)
 		)
 		(property "Voltage" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5140,7 +5086,7 @@
 			)
 		)
 		(property "Current" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5150,7 +5096,7 @@
 			)
 		)
 		(property "TC" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5160,7 +5106,7 @@
 			)
 		)
 		(property "Power" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5170,7 +5116,7 @@
 			)
 		)
 		(property "Tol" ""
-			(at 180.34 116.84 0)
+			(at 180.34 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5225,7 +5171,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 114.046 98.044 90)
 			(hide yes)
 			(show_name no)
@@ -5236,7 +5182,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0747KL"
 			(at 113.03 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5247,7 +5193,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 47K OHM 1% 1/10W 0603"
 			(at 113.03 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5258,7 +5204,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "YAGEO"
 			(at 113.03 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5269,7 +5215,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "RC0603FR-0747KL"
 			(at 113.03 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5280,7 +5226,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C105579"
 			(at 113.03 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5291,7 +5237,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 113.03 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5302,7 +5248,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0022"
 			(at 113.03 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5313,7 +5259,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "75V"
 			(at 113.03 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5333,7 +5279,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±100ppm/°C"
 			(at 113.03 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5343,7 +5289,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "100mW"
 			(at 113.03 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5353,7 +5299,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 113.03 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)

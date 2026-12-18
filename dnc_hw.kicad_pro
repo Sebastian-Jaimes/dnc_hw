@@ -1137,14 +1137,20 @@
       "fields_ordered": [
         {
           "group_by": false,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": false
+        },
+        {
+          "group_by": false,
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": true
         },
         {
-          "group_by": false,
-          "label": "DNP",
-          "name": "${DNP}",
+          "group_by": true,
+          "label": "Reference",
+          "name": "Reference",
           "show": true
         },
         {
@@ -1157,24 +1163,36 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
           "show": true
         },
         {
           "group_by": true,
-          "label": "Reference",
-          "name": "Reference",
+          "label": "Mfg Part #",
+          "name": "Mfg Part #",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
           "show": true
         },
         {
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Footprint",
-          "name": "Footprint",
           "show": true
         },
         {
@@ -1197,12 +1215,6 @@
         },
         {
           "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": true
-        },
-        {
-          "group_by": false,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
           "show": false
@@ -1215,38 +1227,14 @@
         },
         {
           "group_by": false,
-          "label": "TC",
-          "name": "TC",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Power",
-          "name": "Power",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Tol",
-          "name": "Tol",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "LCSC Part #",
-          "name": "LCSC Part #",
-          "show": true
-        },
-        {
-          "group_by": false,
           "label": "Manufacturer",
           "name": "Manufacturer",
           "show": true
         },
         {
-          "group_by": true,
-          "label": "Mfg Part #",
-          "name": "Mfg Part #",
+          "group_by": false,
+          "label": "Supplier",
+          "name": "Supplier",
           "show": true
         },
         {
@@ -1257,8 +1245,8 @@
         },
         {
           "group_by": false,
-          "label": "Supplier",
-          "name": "Supplier",
+          "label": "Power",
+          "name": "Power",
           "show": true
         },
         {
@@ -1275,9 +1263,21 @@
         },
         {
           "group_by": false,
+          "label": "Tol",
+          "name": "Tol",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "TC",
+          "name": "TC",
+          "show": true
+        },
+        {
+          "group_by": false,
           "label": "Comment",
           "name": "Comment",
-          "show": false
+          "show": true
         }
       ],
       "filter_string": "",
@@ -1285,7 +1285,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "${ITEM_NUMBER}"
+      "sort_field": "Reference"
     },
     "bus_aliases": {
       "EXP": [
@@ -1299,7 +1299,7 @@
         "GPS_RX",
         "GPS_PPS"
       ],
-      "I2C_EXT": [
+      "I2C1": [
         "BARO_SCL",
         "BARO_SDA"
       ],
@@ -1462,7 +1462,7 @@
         "uuid": "abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85"
       }
     ],
-    "used_designators": "#FLG1-9,#PWR1-162,BZ1,C1-71,D1-19,FB1-5,H1-8,J1-33,JP1-2,L1-5,Q1,R1-56,SW1-5,TP1-8,U1-18,Y1-9",
+    "used_designators": "#FLG1-9,#PWR1-162,BZ1,C1-71,D1-19,FB1-5,FID1-6,H1-8,J1-33,JP1-2,L1-5,Q1,R1-56,SW1-5,TP1-8,U1-18,Y1-9",
     "variants": []
   },
   "sheets": [
