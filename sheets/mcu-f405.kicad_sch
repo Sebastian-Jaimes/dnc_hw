@@ -2472,7 +2472,10 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_MEC_5E"
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -2483,7 +2486,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "SW"
-				(at 0.635 5.715 0)
+				(at 1.27 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2493,8 +2496,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SW_MEC_5E"
-				(at 0 -3.175 0)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2504,7 +2507,7 @@
 				)
 			)
 			(property "Footprint" ""
-				(at 0 7.62 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2514,8 +2517,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5E.pdf"
-				(at 0 7.62 0)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2525,7 +2528,7 @@
 					)
 				)
 			)
-			(property "Description" "MEC 5E single pole normally-open tactile switch"
+			(property "Description" "Push button switch, generic, two pins"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2547,44 +2550,9 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SW*MEC*5G*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_MEC_5E_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -2.54 2.54) (xy -2.286 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.286 3.81) (xy 2.286 3.81)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "SW_Push_0_1"
 				(circle
-					(center -1.778 2.54)
+					(center -2.032 0)
 					(radius 0.508)
 					(stroke
 						(width 0)
@@ -2596,7 +2564,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 3.81) (xy 0 5.588)
+						(xy 0 1.27) (xy 0 3.048)
 					)
 					(stroke
 						(width 0)
@@ -2607,7 +2575,7 @@
 					)
 				)
 				(circle
-					(center 1.778 2.54)
+					(center 2.032 0)
 					(radius 0.508)
 					(stroke
 						(width 0)
@@ -2619,7 +2587,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 0) (xy 2.54 2.54) (xy 2.286 2.54)
+						(xy 2.54 1.27) (xy -2.54 1.27)
 					)
 					(stroke
 						(width 0)
@@ -2630,7 +2598,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
+					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -2648,7 +2616,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -2658,42 +2626,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3055,12 +2987,6 @@
 		(uuid "a6a614f8-ed34-461d-a927-f6552435f4c6")
 	)
 	(junction
-		(at 68.58 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ae01be3b-9c59-4f53-80f5-7325795268d0")
-	)
-	(junction
 		(at 76.2 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3077,12 +3003,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c40e795d-36d4-4344-b76f-f26f9029f990")
-	)
-	(junction
-		(at 68.58 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d041c108-b080-4750-936c-0ccc66a913d4")
 	)
 	(junction
 		(at 149.86 66.04)
@@ -3455,16 +3375,6 @@
 		)
 		(uuid "f5a57317-53fb-4ddd-9c73-f0fee8265e20")
 	)
-	(wire
-		(pts
-			(xy 66.04 62.23) (xy 66.04 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01ddf45d-ded9-4636-ab6a-58292d5f57ca")
-	)
 	(bus
 		(pts
 			(xy 195.58 96.52) (xy 193.04 96.52)
@@ -3764,16 +3674,6 @@
 			(type default)
 		)
 		(uuid "3879fee3-133b-4b6f-844b-2297d60db502")
-	)
-	(wire
-		(pts
-			(xy 66.04 60.96) (xy 68.58 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "387d6d5b-5a91-4ce8-a8c3-1b3814165135")
 	)
 	(wire
 		(pts
@@ -4727,16 +4627,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 73.66) (xy 68.58 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c19616c3-6c16-4e13-9647-691019fa2da4")
-	)
-	(wire
-		(pts
 			(xy 73.66 73.66) (xy 73.66 74.93)
 		)
 		(stroke
@@ -4764,16 +4654,6 @@
 			(type default)
 		)
 		(uuid "c51f1908-fc17-47b2-92c4-b4ef1321eaaa")
-	)
-	(wire
-		(pts
-			(xy 66.04 72.39) (xy 66.04 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5250f90-376b-4efd-9281-54eb60b687c8")
 	)
 	(wire
 		(pts
@@ -7734,7 +7614,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_MEC_5E")
+		(lib_id "Switch:SW_Push")
 		(at 68.58 67.31 90)
 		(unit 1)
 		(body_style 1)
@@ -7767,7 +7647,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"
 			(at 60.96 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7778,7 +7658,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.apem.com/medias/download/MEC_switches_serie_MULTIMEC5E.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b5da7fd4e81211d634f1332fb1486a1f.pdf?productCode=C221679"
 			(at 60.96 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7789,7 +7669,7 @@
 				)
 			)
 		)
-		(property "Description" "MEC 5E single pole normally-open tactile switch"
+		(property "Description" "SWITCH TACTILE SPST-NO 0.05A 32V"
 			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7800,7 +7680,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "C&K"
 			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7811,7 +7691,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "KMR231NGLFS"
 			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7822,7 +7702,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C221679"
 			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7833,7 +7713,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7844,7 +7724,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "1.0352"
 			(at 68.58 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -7855,7 +7735,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "32V"
 			(at 68.58 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7865,7 +7745,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "50mA"
 			(at 68.58 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7910,12 +7790,6 @@
 		)
 		(pin "2"
 			(uuid "8f643e62-6903-47d3-b5e8-e85e4614161d")
-		)
-		(pin "3"
-			(uuid "957d5464-dd10-49d7-9654-565e4a53f77c")
-		)
-		(pin "4"
-			(uuid "a374a8a9-a35c-4019-a6ab-f2698b993cab")
 		)
 		(instances
 			(project "dnc_hw"
