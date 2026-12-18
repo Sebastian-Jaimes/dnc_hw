@@ -3724,7 +3724,7 @@
 				)
 			)
 		)
-		(property "Cost" "0.26"
+		(property "Cost" "0.2324"
 			(at 144.78 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3746,7 +3746,7 @@
 				)
 			)
 		)
-		(property "Current" " 5A"
+		(property "Current" "5A"
 			(at 144.78 124.46 0)
 			(hide yes)
 			(show_name no)

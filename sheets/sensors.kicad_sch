@@ -2663,7 +2663,7 @@
 				)
 			)
 		)
-		(property "Description" "6-axis IMU (accelerometer + gyroscope), SPI/I2C, OIS/AUX interface, 1.71-3.6V, LGA-14 3x2.5mm"
+		(property "Description" "IMU ACCEL/GYRO I2C/SPI 14LGA"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2674,7 +2674,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Bosch Sensortec"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2685,7 +2685,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "BMI270"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2696,7 +2696,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C2836813"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2707,7 +2707,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2718,7 +2718,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "2.2592"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4301,7 +4301,7 @@
 				)
 			)
 		)
-		(property "Description" "Barometric pressure sensor, 30-125kPa, I2C/I3C/SPI, 1.71-3.6V, LGA-10 2x2mm"
+		(property "Description" "SENSOR 18.13PSIA 10LGA"
 			(at 142.24 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4312,7 +4312,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Bosch Sensortec"
 			(at 142.24 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4323,7 +4323,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "BMP581"
 			(at 142.24 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4334,7 +4334,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C5362283"
 			(at 142.24 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4345,7 +4345,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 142.24 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4356,7 +4356,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "2.2346"
 			(at 142.24 124.46 0)
 			(hide yes)
 			(show_name no)
