@@ -9680,7 +9680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "SJ_Discrete:Vishay_WSLF2512"
 			(at 69.596 67.564 90)
 			(hide yes)
 			(show_name no)
@@ -9691,7 +9691,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.vishay.com/docs/30193/wslf.pdf"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9702,7 +9702,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "RES 0.0005 OHM 1% 10W 2512"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9713,7 +9713,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Vishay Dale"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9724,7 +9724,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "WSLF2512L5000FEA"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9735,7 +9735,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C844703"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9746,7 +9746,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9757,7 +9757,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.7794"
 			(at 69.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9788,7 +9788,7 @@
 				)
 			)
 		)
-		(property "TC" ""
+		(property "TC" "±200ppm/°C"
 			(at 69.85 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9798,7 +9798,7 @@
 				)
 			)
 		)
-		(property "Power" ""
+		(property "Power" "10W"
 			(at 69.85 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9808,7 +9808,7 @@
 				)
 			)
 		)
-		(property "Tol" ""
+		(property "Tol" "±1%"
 			(at 69.85 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
