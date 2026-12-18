@@ -3330,7 +3330,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3341,7 +3341,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://gct.co/files/drawings/usb4105.pdf"
 			(at 110.49 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3352,7 +3352,7 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+		(property "Description" "USB-C (USB TYPE-C) USB 2.0 RECEPTACLE CONNECTOR 16 POSITION SMD"
 			(at 106.68 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3363,7 +3363,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "GCT"
 			(at 106.68 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3374,7 +3374,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "USB4105-GF-A-120"
 			(at 106.68 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3385,7 +3385,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C5184243"
 			(at 106.68 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3396,7 +3396,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 106.68 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3407,7 +3407,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "1.0718"
 			(at 106.68 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3418,7 +3418,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "48V"
 			(at 106.68 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3428,7 +3428,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "5A"
 			(at 106.68 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)

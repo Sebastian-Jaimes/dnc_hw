@@ -1015,7 +1015,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 105.41 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -1091,7 +1091,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 105.41 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -1243,7 +1243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 119.38 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -1471,7 +1471,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 119.38 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -1547,7 +1547,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 105.41 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -1623,7 +1623,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
 			(at 119.38 182.88 0)
 			(hide yes)
 			(show_name no)
