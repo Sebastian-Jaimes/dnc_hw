@@ -2471,7 +2471,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
+		(property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/fdv303n-d.pdf"
 			(at 182.88 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -2483,7 +2483,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" "MOSFET N-CH 25V 680MA SOT-23"
 			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2494,7 +2494,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "onsemi"
 			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2527,7 +2527,7 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2538,7 +2538,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.0469"
 			(at 177.8 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2549,7 +2549,7 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "25V"
 			(at 177.8 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2559,7 +2559,7 @@
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "680mA"
 			(at 177.8 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
