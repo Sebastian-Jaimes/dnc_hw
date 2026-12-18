@@ -1,0 +1,32 @@
+(version 1)
+# Perfil JLCPCB · límites.
+# Mínimos publicados por el fabricante: violarlos es error en el DRC.
+(rule "jlcpcb_limits_pista"
+  (severity error)
+  (constraint track_width (min 0.1mm)))
+(rule "jlcpcb_limits_espacio"
+  (severity error)
+  (constraint clearance (min 0.1mm)))
+(rule "jlcpcb_limits_taladro"
+  (severity error)
+  (constraint hole_size (min 0.15mm)))
+(rule "jlcpcb_limits_via_diametro"
+  (severity error)
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.25mm)))
+(rule "jlcpcb_limits_anillo_pad"
+  (severity error)
+  (condition "A.Type == 'Pad'")
+  (constraint annular_width (min 0.15mm)))
+(rule "jlcpcb_limits_taladro_a_taladro"
+  (severity error)
+  (constraint hole_to_hole (min 0.2mm)))
+(rule "jlcpcb_limits_borde"
+  (severity error)
+  (constraint edge_clearance (min 0.2mm)))
+(rule "jlcpcb_limits_serigrafia_alto"
+  (severity error)
+  (constraint text_height (min 1.0mm)))
+(rule "jlcpcb_limits_serigrafia_trazo"
+  (severity error)
+  (constraint text_thickness (min 0.15mm)))

@@ -1,0 +1,30 @@
+(version 1)
+# Perfil PCBWay · recomendado.
+# Proceso normal del fabricante: por debajo de estos valores la placa cuesta más (advertencia).
+(rule "pcbway_recommended_pista"
+  (severity warning)
+  (constraint track_width (min 0.127mm)))
+(rule "pcbway_recommended_espacio"
+  (severity warning)
+  (constraint clearance (min 0.152mm)))
+(rule "pcbway_recommended_taladro"
+  (severity warning)
+  (constraint hole_size (min 0.2mm)))
+(rule "pcbway_recommended_anillo_via"
+  (severity warning)
+  (condition "A.Type == 'Via'")
+  (constraint annular_width (min 0.127mm)))
+(rule "pcbway_recommended_anillo_pad"
+  (severity warning)
+  (condition "A.Type == 'Pad'")
+  (constraint annular_width (min 0.254mm)))
+(rule "pcbway_recommended_taladro_a_taladro"
+  (severity warning)
+  (constraint hole_to_hole (min 0.28mm)))
+(rule "pcbway_recommended_borde"
+  (severity warning)
+  (constraint edge_clearance (min 0.25mm)))
+(rule "pcbway_recommended_via_diametro"
+  (severity warning)
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.45mm)))

@@ -1,34 +1,32 @@
 (version 1)
-(rule "pcbway_limits_pista"
+# Perfil activo: JLCPCB (límites), revisión P1.
+# Para fabricar con PCBWay: copiar fabrication/profiles/pcbway-limits.kicad_dru sobre este archivo.
+(rule "jlcpcb_limits_pista"
   (severity error)
   (constraint track_width (min 0.1mm)))
-(rule "pcbway_limits_espacio"
+(rule "jlcpcb_limits_espacio"
   (severity error)
   (constraint clearance (min 0.1mm)))
-(rule "pcbway_limits_taladro"
+(rule "jlcpcb_limits_taladro"
   (severity error)
   (constraint hole_size (min 0.15mm)))
-(rule "pcbway_limits_anillo_via"
+(rule "jlcpcb_limits_via_diametro"
   (severity error)
   (condition "A.Type == 'Via'")
-  (constraint annular_width (min 0.1mm)))
-(rule "pcbway_limits_anillo_pad"
+  (constraint via_diameter (min 0.25mm)))
+(rule "jlcpcb_limits_anillo_pad"
   (severity error)
   (condition "A.Type == 'Pad'")
-  (constraint annular_width (min 0.2mm)))
-(rule "pcbway_limits_taladro_a_taladro"
+  (constraint annular_width (min 0.15mm)))
+(rule "jlcpcb_limits_taladro_a_taladro"
   (severity error)
-  (constraint hole_to_hole (min 0.25mm)))
-(rule "pcbway_limits_borde"
+  (constraint hole_to_hole (min 0.2mm)))
+(rule "jlcpcb_limits_borde"
   (severity error)
   (constraint edge_clearance (min 0.2mm)))
-(rule "pcbway_limits_serigrafia_alto"
+(rule "jlcpcb_limits_serigrafia_alto"
   (severity error)
-  (constraint text_height (min 0.8mm)))
-(rule "pcbway_limits_serigrafia_trazo"
+  (constraint text_height (min 1.0mm)))
+(rule "jlcpcb_limits_serigrafia_trazo"
   (severity error)
   (constraint text_thickness (min 0.15mm)))
-(rule "pcbway_limits_via_diametro"
-  (severity error)
-  (condition "A.Type == 'Via'")
-  (constraint via_diameter (min 0.35mm)))

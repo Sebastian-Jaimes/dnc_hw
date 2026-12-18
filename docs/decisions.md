@@ -6,6 +6,7 @@ Una línea por decisión; la más reciente arriba. Decisiones anteriores al 2026
 
 | Fecha | Decisión | Por qué |
 |---|---|---|
+| 2026-12-18 | P1 se fabrica y ensambla en JLCPCB: DRC con sus límites (`dnc_hw.kicad_dru`) y BOM con el preset `JLCPCB_SMT`. Perfiles de PCBWay guardados en `fabrication/profiles/` para revisiones futuras | Ensamble con stock de LCSC; PCBWay queda listo con solo copiar su perfil y usar su preset de BOM |
 | 2026-12-18 | Excepción a la regla de −40 °C en conectores estándar de drones: JST-GH (J9, J31–J33) y JST-SH (J8) de −25 a 85 °C; XT60 (J6) de −20 a 120 °C | Son el estándar de facto (Pixhawk, DJI, LiPo) y los periféricos traen esos cables; no hay equivalente compatible a −40 °C |
 | 2026-12-18 | J8 con pinout DJI (1 VBAT, 2 GND, 3 TX FC, 4 RX FC, 5 GND, 6 sin conectar) en JST-SH de 6 pines; VTX aún no elegido | Compatible con DJI O3/O4 (manual del O3). Walksnail no encaja (pines 5–6 son USB). Confirmar SH frente a GH al elegir el VTX |
 | 2026-12-18 | U2 pasa a STM32G0B1RBT6 (128 KB de flash; mismo pinout que la RET6) | La RET6 (512 KB) no tiene stock en LCSC; el firmware del G0B1 debe caber en 128 KB |

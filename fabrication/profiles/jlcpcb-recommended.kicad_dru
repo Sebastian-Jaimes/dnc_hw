@@ -1,0 +1,14 @@
+(version 1)
+# Perfil JLCPCB · recomendado.
+# Proceso normal del fabricante: por debajo de estos valores la placa cuesta más (advertencia).
+(rule "jlcpcb_recommended_taladro"
+  (severity warning)
+  (constraint hole_size (min 0.2mm)))
+(rule "jlcpcb_recommended_via_diametro"
+  (severity warning)
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.45mm)))
+(rule "jlcpcb_recommended_anillo_pad"
+  (severity warning)
+  (condition "A.Type == 'Pad'")
+  (constraint annular_width (min 0.25mm)))
