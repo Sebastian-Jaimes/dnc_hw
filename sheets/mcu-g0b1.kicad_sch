@@ -5819,6 +5819,7 @@
 			(at 63.5 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5829,6 +5830,7 @@
 			(at 63.5 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5839,6 +5841,7 @@
 			(at 63.5 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5871,6 +5874,7 @@
 			(at 63.5 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6175,6 +6179,7 @@
 			(at 182.88 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6186,6 +6191,7 @@
 			(at 182.88 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6221,6 +6227,7 @@
 			(at 179.07 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6388,6 +6395,7 @@
 			(at 55.88 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6442,6 +6450,7 @@
 			(at 55.88 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6782,6 +6791,7 @@
 			(at 63.5 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6792,6 +6802,7 @@
 			(at 63.5 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6813,6 +6824,7 @@
 			(at 63.5 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6823,6 +6835,7 @@
 			(at 63.5 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6900,7 +6913,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_SH_SM05B-SRSS-TB_1x05-1MP_P1.00mm_Horizontal"
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6911,7 +6924,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf"
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6922,7 +6935,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "CONN HEADER SMD R/A 5POS 1MM"
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6933,7 +6946,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "JST Sales America Inc."
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6944,7 +6957,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" ""
+		(property "Mfg Part #" "SM05B-SRSS-TB(LF)(SN)"
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6955,7 +6968,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" ""
+		(property "LCSC Part #" "C136657"
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6970,6 +6983,7 @@
 			(at 233.68 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6980,6 +6994,7 @@
 			(at 233.68 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6990,13 +7005,14 @@
 			(at 233.68 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "LCSC"
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7007,7 +7023,7 @@
 				)
 			)
 		)
-		(property "Cost" ""
+		(property "Cost" "0.2852"
 			(at 233.68 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7018,20 +7034,22 @@
 				)
 			)
 		)
-		(property "Voltage" ""
+		(property "Voltage" "50V"
 			(at 233.68 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Current" ""
+		(property "Current" "1A"
 			(at 233.68 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8094,6 +8112,7 @@
 			(at 170.18 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8105,6 +8124,7 @@
 			(at 170.18 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8140,6 +8160,7 @@
 			(at 166.37 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8385,6 +8406,7 @@
 			(at 55.88 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8439,6 +8461,7 @@
 			(at 55.88 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9063,6 +9086,7 @@
 			(at 55.88 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9117,6 +9141,7 @@
 			(at 55.88 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9456,6 +9481,7 @@
 			(at 144.78 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9467,6 +9493,7 @@
 			(at 144.78 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9502,6 +9529,7 @@
 			(at 140.97 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9738,6 +9766,7 @@
 			(at 119.38 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9887,6 +9916,7 @@
 			(at 147.32 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9897,6 +9927,7 @@
 			(at 147.32 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9907,6 +9938,7 @@
 			(at 147.32 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9961,6 +9993,7 @@
 			(at 147.32 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9971,6 +10004,7 @@
 			(at 147.32 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10558,6 +10592,7 @@
 			(at 55.88 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10612,6 +10647,7 @@
 			(at 55.88 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10951,6 +10987,7 @@
 			(at 132.08 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10962,6 +10999,7 @@
 			(at 132.08 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10997,6 +11035,7 @@
 			(at 128.27 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11245,6 +11284,7 @@
 			(at 77.47 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11256,6 +11296,7 @@
 			(at 77.47 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11291,6 +11332,7 @@
 			(at 73.66 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
