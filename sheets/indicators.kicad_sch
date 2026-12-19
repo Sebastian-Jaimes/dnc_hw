@@ -1572,7 +1572,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "228c7133-c8f5-4092-9ae1-73daa369c069")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR067"
 			(at 171.45 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -1632,7 +1632,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/16b7fe8e-042e-4230-94b6-bdf3f83dd8c6"
-					(reference "#PWR066")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -2175,9 +2175,9 @@
 		)
 		(property "TC" ""
 			(at 171.45 92.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2186,9 +2186,9 @@
 		)
 		(property "Power" ""
 			(at 171.45 92.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2197,9 +2197,9 @@
 		)
 		(property "Tol" ""
 			(at 171.45 92.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2389,9 +2389,9 @@
 		)
 		(property "TC" ""
 			(at 190.5 92.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2400,9 +2400,9 @@
 		)
 		(property "Power" ""
 			(at 190.5 92.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2411,9 +2411,9 @@
 		)
 		(property "Tol" ""
 			(at 190.5 92.71 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2646,7 +2646,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b8ac9dc-8b03-41aa-b503-dec695961081")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR068"
 			(at 180.34 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2706,7 +2706,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/16b7fe8e-042e-4230-94b6-bdf3f83dd8c6"
-					(reference "#PWR067")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)

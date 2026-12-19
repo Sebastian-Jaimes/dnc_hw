@@ -2763,7 +2763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c365c35-7bad-47f8-b29b-153f81100d61")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR073"
 			(at 213.36 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -2823,7 +2823,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c2feebfa-76d2-4384-8f17-d18418211e87"
-					(reference "#PWR072")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -3033,7 +3033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21915443-7e32-4901-8f91-e7c15366013a")
-		(property "Reference" "C46"
+		(property "Reference" "C47"
 			(at 217.17 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3135,9 +3135,9 @@
 		)
 		(property "Power" ""
 			(at 213.36 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3201,9 +3201,9 @@
 		)
 		(property "Voltage" "25V"
 			(at 217.17 76.1999 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3213,9 +3213,9 @@
 		)
 		(property "Current" ""
 			(at 213.36 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3231,7 +3231,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c2feebfa-76d2-4384-8f17-d18418211e87"
-					(reference "C46")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -3441,7 +3441,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3339d827-eedf-45f0-846f-e6db9bcad4c3")
-		(property "Reference" "C45"
+		(property "Reference" "C46"
 			(at 204.47 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3543,9 +3543,9 @@
 		)
 		(property "Power" ""
 			(at 200.66 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3609,9 +3609,9 @@
 		)
 		(property "Voltage" "50V"
 			(at 204.47 76.1999 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3621,9 +3621,9 @@
 		)
 		(property "Current" ""
 			(at 200.66 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3639,7 +3639,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c2feebfa-76d2-4384-8f17-d18418211e87"
-					(reference "C45")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -3767,9 +3767,9 @@
 		)
 		(property "Voltage" ""
 			(at 139.7 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3778,9 +3778,9 @@
 		)
 		(property "Current" ""
 			(at 139.7 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3789,9 +3789,9 @@
 		)
 		(property "TC" ""
 			(at 139.7 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3800,9 +3800,9 @@
 		)
 		(property "Power" ""
 			(at 139.7 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3811,9 +3811,9 @@
 		)
 		(property "Tol" ""
 			(at 139.7 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4073,7 +4073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "970eba96-7973-4d6b-8766-cd662bae39f9")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR074"
 			(at 229.87 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4185,9 +4185,9 @@
 		)
 		(property "Voltage" ""
 			(at 223.52 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4196,9 +4196,9 @@
 		)
 		(property "Current" ""
 			(at 223.52 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4207,9 +4207,9 @@
 		)
 		(property "TC" ""
 			(at 223.52 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4218,9 +4218,9 @@
 		)
 		(property "Power" ""
 			(at 223.52 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4229,9 +4229,9 @@
 		)
 		(property "Tol" ""
 			(at 223.52 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4244,7 +4244,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c2feebfa-76d2-4384-8f17-d18418211e87"
-					(reference "#PWR073")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -4564,9 +4564,9 @@
 		)
 		(property "Voltage" ""
 			(at 203.2 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4575,9 +4575,9 @@
 		)
 		(property "Current" ""
 			(at 203.2 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4586,9 +4586,9 @@
 		)
 		(property "TC" ""
 			(at 203.2 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4597,9 +4597,9 @@
 		)
 		(property "Power" ""
 			(at 203.2 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4608,9 +4608,9 @@
 		)
 		(property "Tol" ""
 			(at 203.2 110.49 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4666,7 +4666,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf5ec11a-d448-4e85-a6a7-a04807ec3e0b")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR071"
 			(at 187.96 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4726,7 +4726,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c2feebfa-76d2-4384-8f17-d18418211e87"
-					(reference "#PWR070")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -4745,7 +4745,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfcd11cf-23ac-4462-a78d-ee348bad05dc")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR072"
 			(at 200.66 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4805,7 +4805,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c2feebfa-76d2-4384-8f17-d18418211e87"
-					(reference "#PWR071")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -4822,7 +4822,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c160b481-ba77-4de2-b6b3-f6ff756e587b")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR069"
 			(at 139.7 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4933,9 +4933,9 @@
 		)
 		(property "Voltage" ""
 			(at 139.7 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4944,9 +4944,9 @@
 		)
 		(property "Current" ""
 			(at 139.7 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4955,9 +4955,9 @@
 		)
 		(property "TC" ""
 			(at 139.7 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4966,9 +4966,9 @@
 		)
 		(property "Power" ""
 			(at 139.7 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4977,9 +4977,9 @@
 		)
 		(property "Tol" ""
 			(at 139.7 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4992,7 +4992,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c2feebfa-76d2-4384-8f17-d18418211e87"
-					(reference "#PWR068")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -5011,7 +5011,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f646e884-75d1-4631-9d8e-d436868ac2c8")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR070"
 			(at 173.99 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -5123,9 +5123,9 @@
 		)
 		(property "Voltage" ""
 			(at 180.34 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5134,9 +5134,9 @@
 		)
 		(property "Current" ""
 			(at 180.34 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5145,9 +5145,9 @@
 		)
 		(property "TC" ""
 			(at 180.34 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5156,9 +5156,9 @@
 		)
 		(property "Power" ""
 			(at 180.34 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5167,9 +5167,9 @@
 		)
 		(property "Tol" ""
 			(at 180.34 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5182,7 +5182,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/c2feebfa-76d2-4384-8f17-d18418211e87"
-					(reference "#PWR069")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -5526,9 +5526,9 @@
 		)
 		(property "TC" ""
 			(at 187.96 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5537,9 +5537,9 @@
 		)
 		(property "Power" ""
 			(at 187.96 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5548,9 +5548,9 @@
 		)
 		(property "Tol" ""
 			(at 187.96 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
