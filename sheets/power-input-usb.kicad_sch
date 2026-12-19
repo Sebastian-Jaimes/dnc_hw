@@ -2991,6 +2991,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 130.81 87.63 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3001,6 +3002,7 @@
 		)
 		(property "Power" "100mW"
 			(at 130.81 87.63 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3011,6 +3013,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 130.81 87.63 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3177,6 +3180,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 130.81 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3187,6 +3191,7 @@
 		)
 		(property "Power" "100mW"
 			(at 130.81 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3197,6 +3202,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 130.81 85.09 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3420,6 +3426,7 @@
 		)
 		(property "Voltage" "48V"
 			(at 106.68 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3430,6 +3437,7 @@
 		)
 		(property "Current" "5A"
 			(at 106.68 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3440,6 +3448,7 @@
 		)
 		(property "TC" ""
 			(at 106.68 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3450,6 +3459,7 @@
 		)
 		(property "Power" ""
 			(at 106.68 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3460,6 +3470,7 @@
 		)
 		(property "Tol" ""
 			(at 106.68 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

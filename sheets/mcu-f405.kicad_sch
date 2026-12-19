@@ -2869,7 +2869,7 @@
 	)
 	(text "@NOTA:\nVBAT"
 		(exclude_from_sim no)
-		(at 166.116 33.274 0)
+		(at 165.354 33.274 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7024,6 +7024,7 @@
 		)
 		(property "TC" ""
 			(at 83.82 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7034,6 +7035,7 @@
 		)
 		(property "Power" "100mW"
 			(at 83.82 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7044,6 +7046,7 @@
 		)
 		(property "Tol" "±5%"
 			(at 83.82 95.25 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7291,6 +7294,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 97.79 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7301,6 +7305,7 @@
 		)
 		(property "Power" "100mW"
 			(at 97.79 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7311,6 +7316,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 97.79 72.39 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7626,7 +7632,7 @@
 		(fields_autoplaced yes)
 		(uuid "367d5d63-0d66-427e-8a03-60db10b46707")
 		(property "Reference" "SW1"
-			(at 62.23 66.0399 90)
+			(at 64.77 66.0399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7637,7 +7643,7 @@
 			)
 		)
 		(property "Value" "NRST"
-			(at 62.23 68.5799 90)
+			(at 64.77 68.5799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7737,6 +7743,7 @@
 		)
 		(property "Voltage" "32V"
 			(at 68.58 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7747,6 +7754,7 @@
 		)
 		(property "Current" "50mA"
 			(at 68.58 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8602,6 +8610,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 74.93 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8612,6 +8621,7 @@
 		)
 		(property "Power" "100mW"
 			(at 74.93 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8622,6 +8632,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 74.93 54.61 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8791,6 +8802,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 97.79 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8801,6 +8813,7 @@
 		)
 		(property "Power" "100mW"
 			(at 97.79 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8811,6 +8824,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 97.79 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9316,6 +9330,7 @@
 		)
 		(property "TC" ""
 			(at 83.82 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9326,6 +9341,7 @@
 		)
 		(property "Power" "100mW"
 			(at 83.82 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9336,6 +9352,7 @@
 		)
 		(property "Tol" "±5%"
 			(at 83.82 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9582,6 +9599,7 @@
 		)
 		(property "TC" ""
 			(at 83.82 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9592,6 +9610,7 @@
 		)
 		(property "Power" "100mW"
 			(at 83.82 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9602,6 +9621,7 @@
 		)
 		(property "Tol" "±5%"
 			(at 83.82 129.54 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10573,6 +10593,7 @@
 		)
 		(property "Tol" "±25%"
 			(at 176.53 36.83 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11402,6 +11423,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 226.06 144.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11412,6 +11434,7 @@
 		)
 		(property "Power" "100mW"
 			(at 226.06 144.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11422,6 +11445,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 226.06 144.78 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12444,6 +12468,7 @@
 		)
 		(property "TC" ""
 			(at 83.82 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12454,6 +12479,7 @@
 		)
 		(property "Power" "100mW"
 			(at 83.82 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12464,6 +12490,7 @@
 		)
 		(property "Tol" "±5%"
 			(at 83.82 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12978,6 +13005,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 226.06 134.62 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12988,6 +13016,7 @@
 		)
 		(property "Power" "100mW"
 			(at 226.06 134.62 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12998,6 +13027,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 226.06 134.62 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

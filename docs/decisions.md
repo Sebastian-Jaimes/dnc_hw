@@ -6,6 +6,7 @@ Una línea por decisión; la más reciente arriba. Decisiones anteriores al 2026
 
 | Fecha | Decisión | Por qué |
 |---|---|---|
+| 2026-12-18 | Batería por pads (J6, cable 12 AWG soldado, huella SolderWire 4 mm²); el XT60 va en el extremo del cable, fuera de la placa. Reemplaza el XT60 vertical en el PCB | Sin conector limitando la corriente ni esfuerzos de conexión sobre el PCB; la batería se ubica donde convenga en el frame (PCB dentro del ZMR250) |
 | 2026-12-18 | P1 ensamblada a mano: cautín para pasivos, SOT, LQFP y conectores; aire caliente con stencil y pasta para los LGA (BMI270, BMP581), WSON (TPS62162, TPD6F002), el pad del TPS54331, L1, L2 y el USB-C. Sin ensamble en JLCPCB (solo PCB y stencil) | Control del proceso y sin rediseño; el layout debe dejar acceso al aire caliente y alejar plásticos de esas piezas |
 | 2026-12-18 | P1 se fabrica y ensambla en JLCPCB: DRC con sus límites (`dnc_hw.kicad_dru`) y BOM con el preset `JLCPCB_SMT`. Perfiles de PCBWay guardados en `fabrication/profiles/` para revisiones futuras | Ensamble con stock de LCSC; PCBWay queda listo con solo copiar su perfil y usar su preset de BOM |
 | 2026-12-18 | Excepción a la regla de −40 °C en conectores estándar de drones: JST-GH (J9, J31–J33) y JST-SH (J8) de −25 a 85 °C; XT60 (J6) de −20 a 120 °C | Son el estándar de facto (Pixhawk, DJI, LiPo) y los periféricos traen esos cables; no hay equivalente compatible a −40 °C |

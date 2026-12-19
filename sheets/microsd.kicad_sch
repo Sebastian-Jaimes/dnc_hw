@@ -2953,6 +2953,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 105.41 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2963,6 +2964,7 @@
 		)
 		(property "Current" ""
 			(at 105.41 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2973,6 +2975,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 105.41 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2983,6 +2986,7 @@
 		)
 		(property "Power" "100mW"
 			(at 105.41 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2993,6 +2997,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 105.41 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3353,6 +3358,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 97.79 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3363,6 +3369,7 @@
 		)
 		(property "Current" ""
 			(at 97.79 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3373,6 +3380,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 97.79 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3383,6 +3391,7 @@
 		)
 		(property "Power" "100mW"
 			(at 97.79 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3393,6 +3402,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 97.79 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3971,6 +3981,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 90.17 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3981,6 +3992,7 @@
 		)
 		(property "Current" ""
 			(at 90.17 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3991,6 +4003,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 90.17 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4001,6 +4014,7 @@
 		)
 		(property "Power" "100mW"
 			(at 90.17 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4011,6 +4025,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 90.17 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4343,6 +4358,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 82.55 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4353,6 +4369,7 @@
 		)
 		(property "Current" ""
 			(at 82.55 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4363,6 +4380,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 82.55 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4373,6 +4391,7 @@
 		)
 		(property "Power" "100mW"
 			(at 82.55 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4383,6 +4402,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 82.55 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5261,6 +5281,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 113.03 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5271,6 +5292,7 @@
 		)
 		(property "Current" ""
 			(at 113.03 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5281,6 +5303,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 113.03 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5291,6 +5314,7 @@
 		)
 		(property "Power" "100mW"
 			(at 113.03 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5301,6 +5325,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 113.03 97.79 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -5133,6 +5133,7 @@
 		)
 		(property "Voltage" "18V"
 			(at 36.83 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5143,6 +5144,7 @@
 		)
 		(property "Current" ""
 			(at 36.83 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5153,6 +5155,7 @@
 		)
 		(property "TC" ""
 			(at 36.83 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5163,6 +5166,7 @@
 		)
 		(property "Power" "600W"
 			(at 36.83 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5173,6 +5177,7 @@
 		)
 		(property "Tol" ""
 			(at 36.83 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6294,6 +6299,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 95.25 41.91 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6304,6 +6310,7 @@
 		)
 		(property "Current" ""
 			(at 95.25 41.91 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6314,6 +6321,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 95.25 41.91 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6324,6 +6332,7 @@
 		)
 		(property "Power" "100mW"
 			(at 95.25 41.91 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6334,6 +6343,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 95.25 41.91 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6638,6 +6648,7 @@
 		)
 		(property "Voltage" "40V"
 			(at 238.76 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6648,6 +6659,7 @@
 		)
 		(property "Current" "1A"
 			(at 238.76 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6658,6 +6670,7 @@
 		)
 		(property "TC" ""
 			(at 238.76 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6668,6 +6681,7 @@
 		)
 		(property "Power" ""
 			(at 238.76 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6678,6 +6692,7 @@
 		)
 		(property "Tol" ""
 			(at 238.76 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7345,7 +7360,7 @@
 		(fields_autoplaced yes)
 		(uuid "4711f150-ea40-4461-8d78-2cb45e94935f")
 		(property "Reference" "C31"
-			(at 99.06 72.3899 0)
+			(at 99.06 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7356,7 +7371,7 @@
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 99.06 74.9299 0)
+			(at 99.06 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7455,17 +7470,19 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 102.87 73.66 0)
+			(at 99.06 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Current" ""
 			(at 102.87 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7476,6 +7493,7 @@
 		)
 		(property "TC" "X7R"
 			(at 102.87 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7486,6 +7504,7 @@
 		)
 		(property "Power" ""
 			(at 102.87 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7496,6 +7515,7 @@
 		)
 		(property "Tol" "±10%"
 			(at 102.87 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7869,7 +7889,6 @@
 	(symbol
 		(lib_id "Device:C")
 		(at 90.17 73.66 0)
-		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7877,32 +7896,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "532b832f-1fa2-4a7a-b0f9-cd1e1048eac1")
 		(property "Reference" "C30"
-			(at 86.36 72.3899 0)
+			(at 86.36 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "4.7uF"
-			(at 86.36 74.9299 0)
+			(at 86.36 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 89.2048 77.47 0)
+			(at 91.1352 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7990,17 +8008,19 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 90.17 73.66 0)
+			(at 86.36 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Current" ""
 			(at 90.17 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8011,6 +8031,7 @@
 		)
 		(property "TC" "X7R"
 			(at 90.17 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8021,6 +8042,7 @@
 		)
 		(property "Power" ""
 			(at 90.17 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8031,6 +8053,7 @@
 		)
 		(property "Tol" "±10%"
 			(at 90.17 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8760,6 +8783,7 @@
 		)
 		(property "Voltage" "40V"
 			(at 82.55 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8770,6 +8794,7 @@
 		)
 		(property "Current" "4A"
 			(at 82.55 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8780,6 +8805,7 @@
 		)
 		(property "TC" ""
 			(at 82.55 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8790,6 +8816,7 @@
 		)
 		(property "Power" ""
 			(at 82.55 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8800,6 +8827,7 @@
 		)
 		(property "Tol" ""
 			(at 82.55 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9389,7 +9417,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -9405,7 +9433,7 @@
 				)
 			)
 		)
-		(property "Value" "XT-60"
+		(property "Value" "BATT 12AWG"
 			(at 20.32 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9415,7 +9443,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+		(property "Footprint" "Connector_Wire:SolderWire-4sqmm_1x02_P12mm_D3mm_OD6mm"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9426,7 +9454,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/bf4ed80d93eda3bacf37967ce1d2662b.pdf?productCode=C98733"
+		(property "Datasheet" ""
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9437,7 +9465,7 @@
 				)
 			)
 		)
-		(property "Description" "XT60 MALE CONNECTOR 2POS 35A"
+		(property "Description" "Pads para cable de batería 12 AWG (pigtail con XT60 fuera de la placa)"
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9448,7 +9476,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Changzhou Amass Electronics"
+		(property "Manufacturer" ""
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9459,7 +9487,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" "XT60-M"
+		(property "Mfg Part #" ""
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9470,7 +9498,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C98733"
+		(property "LCSC Part #" ""
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9481,7 +9509,7 @@
 				)
 			)
 		)
-		(property "Supplier" "LCSC"
+		(property "Supplier" ""
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9492,7 +9520,7 @@
 				)
 			)
 		)
-		(property "Cost" "0.3508"
+		(property "Cost" ""
 			(at 20.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9503,8 +9531,9 @@
 				)
 			)
 		)
-		(property "Voltage" "500V"
+		(property "Voltage" ""
 			(at 20.32 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9513,8 +9542,9 @@
 				)
 			)
 		)
-		(property "Current" "35A"
+		(property "Current" ""
 			(at 20.32 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9525,6 +9555,7 @@
 		)
 		(property "TC" ""
 			(at 20.32 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9535,6 +9566,7 @@
 		)
 		(property "Power" ""
 			(at 20.32 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9545,6 +9577,7 @@
 		)
 		(property "Tol" ""
 			(at 20.32 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9770,6 +9803,7 @@
 		)
 		(property "Voltage" ""
 			(at 69.85 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9780,6 +9814,7 @@
 		)
 		(property "Current" ""
 			(at 69.85 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9790,6 +9825,7 @@
 		)
 		(property "TC" "±200ppm/°C"
 			(at 69.85 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9800,6 +9836,7 @@
 		)
 		(property "Power" "10W"
 			(at 69.85 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9810,6 +9847,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 69.85 68.58 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10194,7 +10232,7 @@
 		(fields_autoplaced yes)
 		(uuid "8e1248bc-17db-4a46-a6dc-aa9af181dd61")
 		(property "Reference" "C34"
-			(at 113.03 72.3899 0)
+			(at 113.03 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10205,7 +10243,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 113.03 74.9299 0)
+			(at 113.03 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10304,17 +10342,19 @@
 			)
 		)
 		(property "Voltage" "50V"
-			(at 116.84 73.66 0)
+			(at 113.03 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Current" ""
 			(at 116.84 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10325,6 +10365,7 @@
 		)
 		(property "TC" "C0G, NP0"
 			(at 116.84 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10335,6 +10376,7 @@
 		)
 		(property "Power" ""
 			(at 116.84 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10345,6 +10387,7 @@
 		)
 		(property "Tol" "±5%"
 			(at 116.84 73.66 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10490,6 +10533,7 @@
 		)
 		(property "Voltage" ""
 			(at 149.86 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10500,6 +10544,7 @@
 		)
 		(property "Current" "2.84A"
 			(at 149.86 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10510,6 +10555,7 @@
 		)
 		(property "TC" ""
 			(at 149.86 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10520,6 +10566,7 @@
 		)
 		(property "Power" ""
 			(at 149.86 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10530,6 +10577,7 @@
 		)
 		(property "Tol" "±20%"
 			(at 149.86 123.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10675,6 +10723,7 @@
 		)
 		(property "Voltage" ""
 			(at 154.94 161.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10685,6 +10734,7 @@
 		)
 		(property "Current" "500mA"
 			(at 154.94 161.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10695,6 +10745,7 @@
 		)
 		(property "TC" ""
 			(at 154.94 161.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10705,6 +10756,7 @@
 		)
 		(property "Power" ""
 			(at 154.94 161.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10715,6 +10767,7 @@
 		)
 		(property "Tol" "±25%"
 			(at 154.94 161.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11130,6 +11183,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 250.19 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11140,6 +11194,7 @@
 		)
 		(property "Current" ""
 			(at 250.19 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11150,6 +11205,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 250.19 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11160,6 +11216,7 @@
 		)
 		(property "Power" "100mW"
 			(at 250.19 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11170,6 +11227,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 250.19 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11239,6 +11297,17 @@
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps62162.pdf"
 			(at 134.62 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IC REG BUCK 3.3V 1A 8WSON"
+			(at 134.62 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11349,17 +11418,6 @@
 		)
 		(property "Supplier" "LCSC"
 			(at 134.62 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "IC REG BUCK 3.3V 1A 8WSON"
-			(at 134.62 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12094,6 +12152,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 64.77 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12104,6 +12163,7 @@
 		)
 		(property "Current" ""
 			(at 64.77 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12114,6 +12174,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 64.77 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12124,6 +12185,7 @@
 		)
 		(property "Power" "100mW"
 			(at 64.77 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12134,6 +12196,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 64.77 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12481,6 +12544,17 @@
 				)
 			)
 		)
+		(property "Description" "IC CURRENT MONITOR 0.5% SOT23-5"
+			(at 86.36 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Cost" "0.8558"
 			(at 86.36 36.703 0)
 			(hide yes)
@@ -12582,17 +12656,6 @@
 		)
 		(property "Supplier" "LCSC"
 			(at 86.36 36.703 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "IC CURRENT MONITOR 0.5% SOT23-5"
-			(at 86.36 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12985,6 +13048,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 237.49 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12995,6 +13059,7 @@
 		)
 		(property "Current" ""
 			(at 237.49 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13005,6 +13070,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 237.49 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13015,6 +13081,7 @@
 		)
 		(property "Power" "100mW"
 			(at 237.49 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13025,6 +13092,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 237.49 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13408,6 +13476,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 64.77 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13418,6 +13487,7 @@
 		)
 		(property "Current" ""
 			(at 64.77 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13428,6 +13498,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 64.77 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13438,6 +13509,7 @@
 		)
 		(property "Power" "100mW"
 			(at 64.77 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13448,6 +13520,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 64.77 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13875,6 +13948,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 132.08 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13885,6 +13959,7 @@
 		)
 		(property "Current" ""
 			(at 132.08 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13895,6 +13970,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 132.08 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13905,6 +13981,7 @@
 		)
 		(property "Power" "100mW"
 			(at 132.08 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13915,6 +13992,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 132.08 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14141,6 +14219,7 @@
 		)
 		(property "Voltage" "40V"
 			(at 198.12 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14151,6 +14230,7 @@
 		)
 		(property "Current" "3A"
 			(at 198.12 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14161,6 +14241,7 @@
 		)
 		(property "TC" ""
 			(at 198.12 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14171,6 +14252,7 @@
 		)
 		(property "Power" ""
 			(at 198.12 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14181,6 +14263,7 @@
 		)
 		(property "Tol" ""
 			(at 198.12 78.74 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14484,6 +14567,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 177.8 128.27 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14494,6 +14578,7 @@
 		)
 		(property "Current" ""
 			(at 177.8 128.27 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14504,6 +14589,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 177.8 128.27 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14514,6 +14600,7 @@
 		)
 		(property "Power" "100mW"
 			(at 177.8 128.27 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14524,6 +14611,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 177.8 128.27 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14671,6 +14759,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 154.94 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14681,6 +14770,7 @@
 		)
 		(property "Current" ""
 			(at 154.94 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14691,6 +14781,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 154.94 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14701,6 +14792,7 @@
 		)
 		(property "Power" "100mW"
 			(at 154.94 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14711,6 +14803,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 154.94 132.08 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16134,6 +16227,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 127 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16144,6 +16238,7 @@
 		)
 		(property "Current" ""
 			(at 127 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16154,6 +16249,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 127 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16164,6 +16260,7 @@
 		)
 		(property "Power" "100mW"
 			(at 127 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16174,6 +16271,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 127 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16407,6 +16505,17 @@
 				)
 			)
 		)
+		(property "Description" "IC REG LINEAR 3.3V 250MA SOT23-5"
+			(at 134.62 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Cost" "0.1644"
 			(at 134.62 151.13 0)
 			(hide yes)
@@ -16508,17 +16617,6 @@
 		)
 		(property "Supplier" "LCSC"
 			(at 134.62 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "IC REG LINEAR 3.3V 250MA SOT23-5"
-			(at 134.62 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

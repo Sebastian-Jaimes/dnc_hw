@@ -3129,6 +3129,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 85.09 113.03 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3139,6 +3140,7 @@
 		)
 		(property "Power" "100mW"
 			(at 85.09 113.03 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3149,6 +3151,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 85.09 113.03 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3613,6 +3616,7 @@
 		)
 		(property "TC" ""
 			(at 120.65 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3623,6 +3627,7 @@
 		)
 		(property "Power" ""
 			(at 120.65 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3633,6 +3638,7 @@
 		)
 		(property "Tol" ""
 			(at 120.65 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3665,6 +3671,7 @@
 		)
 		(property "Voltage" "50V"
 			(at 120.65 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3675,6 +3682,7 @@
 		)
 		(property "Current" "1A"
 			(at 120.65 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3813,6 +3821,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 200.66 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3823,6 +3832,7 @@
 		)
 		(property "Power" "100mW"
 			(at 200.66 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3833,6 +3843,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 200.66 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4705,6 +4716,17 @@
 				(justify left)
 			)
 		)
+		(property "Description" "TVS DIODE 5.25VWM 17VC SOT23-6"
+			(at 96.52 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Cost" "0.2324"
 			(at 109.22 139.7 0)
 			(hide yes)
@@ -4823,17 +4845,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(property "Description" "TVS DIODE 5.25VWM 17VC SOT23-6"
-			(at 96.52 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(pin "6"
@@ -4920,6 +4931,17 @@
 				(justify left)
 			)
 		)
+		(property "Description" "TVS DIODE 5.25VWM 17VC SOT23-6"
+			(at 162.56 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Cost" "0.2324"
 			(at 175.26 73.66 0)
 			(hide yes)
@@ -5038,17 +5060,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(property "Description" "TVS DIODE 5.25VWM 17VC SOT23-6"
-			(at 162.56 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(pin "6"
@@ -5181,6 +5192,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 87.63 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5191,6 +5203,7 @@
 		)
 		(property "Power" "100mW"
 			(at 87.63 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5201,6 +5214,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 87.63 107.95 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5483,6 +5497,17 @@
 				(justify left)
 			)
 		)
+		(property "Description" "TVS DIODE 5.25VWM 17VC SOT23-6"
+			(at 209.55 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Cost" "0.2324"
 			(at 222.25 139.7 0)
 			(hide yes)
@@ -5601,17 +5626,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-		(property "Description" "TVS DIODE 5.25VWM 17VC SOT23-6"
-			(at 209.55 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(pin "6"
@@ -5822,6 +5836,7 @@
 		)
 		(property "TC" ""
 			(at 186.69 55.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5832,6 +5847,7 @@
 		)
 		(property "Power" ""
 			(at 186.69 55.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5842,6 +5858,7 @@
 		)
 		(property "Tol" ""
 			(at 186.69 55.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5874,6 +5891,7 @@
 		)
 		(property "Voltage" "50V"
 			(at 186.69 55.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5884,6 +5902,7 @@
 		)
 		(property "Current" "1A"
 			(at 186.69 55.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6101,6 +6120,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 198.12 113.03 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6111,6 +6131,7 @@
 		)
 		(property "Power" "100mW"
 			(at 198.12 113.03 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6121,6 +6142,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 198.12 113.03 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6290,6 +6312,7 @@
 		)
 		(property "TC" ""
 			(at 233.68 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6300,6 +6323,7 @@
 		)
 		(property "Power" ""
 			(at 233.68 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6310,6 +6334,7 @@
 		)
 		(property "Tol" ""
 			(at 233.68 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6342,6 +6367,7 @@
 		)
 		(property "Voltage" "50V"
 			(at 233.68 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6352,6 +6378,7 @@
 		)
 		(property "Current" "1A"
 			(at 233.68 121.92 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6520,6 +6547,17 @@
 				)
 			)
 		)
+		(property "Description" "IC BUF NON-INVERT 5.5V SOT23-5"
+			(at 113.03 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Cost" "0.1269"
 			(at 113.03 53.34 0)
 			(hide yes)
@@ -6620,17 +6658,6 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 113.03 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "IC BUF NON-INVERT 5.5V SOT23-5"
 			(at 113.03 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7082,6 +7109,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 140.97 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7092,6 +7120,7 @@
 		)
 		(property "Current" ""
 			(at 140.97 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7102,6 +7131,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 140.97 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7112,6 +7142,7 @@
 		)
 		(property "Power" "100mW"
 			(at 140.97 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7122,6 +7153,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 140.97 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -2960,6 +2960,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 119.38 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2970,6 +2971,7 @@
 		)
 		(property "Current" ""
 			(at 119.38 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2980,6 +2982,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 119.38 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2990,6 +2993,7 @@
 		)
 		(property "Power" "100mW"
 			(at 119.38 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3000,6 +3004,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 119.38 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3945,6 +3950,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 123.19 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3955,6 +3961,7 @@
 		)
 		(property "Current" ""
 			(at 123.19 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3965,6 +3972,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 123.19 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3975,6 +3983,7 @@
 		)
 		(property "Power" "100mW"
 			(at 123.19 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3985,6 +3994,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 123.19 115.57 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4954,6 +4964,7 @@
 		)
 		(property "Voltage" "75V"
 			(at 95.25 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4964,6 +4975,7 @@
 		)
 		(property "Current" ""
 			(at 95.25 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4974,6 +4986,7 @@
 		)
 		(property "TC" "±100ppm/°C"
 			(at 95.25 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4984,6 +4997,7 @@
 		)
 		(property "Power" "100mW"
 			(at 95.25 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4994,6 +5008,7 @@
 		)
 		(property "Tol" "±1%"
 			(at 95.25 86.36 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
