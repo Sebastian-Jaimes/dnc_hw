@@ -1311,9 +1311,9 @@
         "GPS_RX",
         "GPS_PPS"
       ],
-      "I2C1": [
-        "BARO_SCL",
-        "BARO_SDA"
+      "I2C_EXT": [
+        "I2C1_SCL",
+        "I2C1_SDA"
       ],
       "IND": [
         "LED_STATUS",

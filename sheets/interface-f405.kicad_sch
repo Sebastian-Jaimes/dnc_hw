@@ -3646,7 +3646,7 @@
 		)
 		(uuid "c13ea06f-b9b6-4a28-a9c1-ca8b4a377fba")
 	)
-	(label "BARO_SCL"
+	(label "I2C1_SCL"
 		(at 123.19 48.26 180)
 		(effects
 			(font
@@ -3656,7 +3656,7 @@
 		)
 		(uuid "c9fca0d5-18fa-4d81-83bd-3a4d62bf1e05")
 	)
-	(label "BARO_SDA"
+	(label "I2C1_SDA"
 		(at 123.19 50.8 180)
 		(effects
 			(font
@@ -3723,7 +3723,7 @@
 		)
 		(uuid "746862f8-775d-4808-8af1-ee49b26031ca")
 	)
-	(hierarchical_label "{I2C1}"
+	(hierarchical_label "{I2C_EXT}"
 		(shape bidirectional)
 		(at 106.68 45.72 180)
 		(effects
