@@ -6824,7 +6824,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "39pF"
+		(property "Value" "120pF"
 			(at 143.51 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6846,7 +6846,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/download/specsheet/CC0603JRNPO9BN390"
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/CC0603JRNPO9BN121"
 			(at 147.32 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6857,7 +6857,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 39PF 50V C0G/NPO 0603"
+		(property "Description" "CAP CER 120PF 50V C0G/NPO 0603"
 			(at 147.32 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6868,7 +6868,7 @@
 				)
 			)
 		)
-		(property "Cost" "0.0033"
+		(property "Cost" "0.0050"
 			(at 147.32 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6879,7 +6879,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C107049"
+		(property "LCSC Part #" "C107035"
 			(at 147.32 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6890,7 +6890,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" "CC0603JRNPO9BN390"
+		(property "Mfg Part #" "CC0603JRNPO9BN121"
 			(at 147.32 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -8193,7 +8193,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "49.9k"
+		(property "Value" "18k"
 			(at 156.21 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8215,7 +8215,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0749K9L"
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0718KL"
 			(at 153.67 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8226,7 +8226,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 49.9K OHM 1% 1/10W 0603"
+		(property "Description" "RES 18K OHM 1% 1/10W 0603"
 			(at 153.67 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8292,7 +8292,7 @@
 				)
 			)
 		)
-		(property "Cost" "0.0028"
+		(property "Cost" "0.0036"
 			(at 153.67 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8314,7 +8314,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C114624"
+		(property "LCSC Part #" "C114610"
 			(at 153.67 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8325,7 +8325,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" "RC0603FR-0749K9L"
+		(property "Mfg Part #" "RC0603FR-0718KL"
 			(at 153.67 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9256,7 +9256,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7nF"
+		(property "Value" "1.5nF"
 			(at 157.48 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9278,7 +9278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/download/specsheet/CC0603JRNPO9BN472"
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/CC0603JRNPO9BN152"
 			(at 153.67 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9289,7 +9289,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 4700PF 50V C0G/NPO 0603"
+		(property "Description" "CAP CER 1500PF 50V C0G/NPO 0603"
 			(at 153.67 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9300,7 +9300,7 @@
 				)
 			)
 		)
-		(property "Cost" "0.028"
+		(property "Cost" "0.0125"
 			(at 153.67 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9311,7 +9311,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C576818"
+		(property "LCSC Part #" "C107039"
 			(at 153.67 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9322,7 +9322,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" "CC0603JRNPO9BN472"
+		(property "Mfg Part #" "CC0603JRNPO9BN152"
 			(at 153.67 83.82 0)
 			(hide yes)
 			(show_name no)
