@@ -3453,7 +3453,7 @@
 		(uuid "96d64322-fef3-4901-af7b-2f0e13185952")
 	)
 	(junction
-		(at 237.49 83.82)
+		(at 237.49 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a9f372d-79a9-4d17-b0d5-58b74f02023a")
@@ -3846,23 +3846,13 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 82.55) (xy 237.49 83.82)
+			(xy 237.49 91.44) (xy 237.49 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3f2a625f-ef70-419e-921a-f5533b58bd61")
-	)
-	(wire
-		(pts
-			(xy 237.49 73.66) (xy 237.49 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ff72420-0004-4ccc-9568-32771a3891ca")
 	)
 	(wire
 		(pts
@@ -4093,6 +4083,16 @@
 			(type default)
 		)
 		(uuid "651f94b1-2a91-46bb-810e-a71eead26a35")
+	)
+	(wire
+		(pts
+			(xy 237.49 82.55) (xy 237.49 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6590f7be-c873-40c8-84e1-880c64962deb")
 	)
 	(wire
 		(pts
@@ -4526,16 +4526,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 85.09) (xy 237.49 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca899f4c-deb0-4f61-9fec-994b493061af")
-	)
-	(wire
-		(pts
 			(xy 151.13 138.43) (xy 154.94 138.43)
 		)
 		(stroke
@@ -4543,16 +4533,6 @@
 			(type default)
 		)
 		(uuid "cb90ecc5-e862-4a8b-891b-3f4d20cd5073")
-	)
-	(wire
-		(pts
-			(xy 231.14 93.98) (xy 231.14 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ccf07977-73dc-49a3-8b32-e44a8f739107")
 	)
 	(wire
 		(pts
@@ -4576,7 +4556,17 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 93.98) (xy 231.14 93.98)
+			(xy 237.49 73.66) (xy 237.49 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d006e3a7-6991-4985-8f67-e4e0f477c5ae")
+	)
+	(wire
+		(pts
+			(xy 227.33 92.71) (xy 237.49 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4653,16 +4643,6 @@
 			(type default)
 		)
 		(uuid "e66c87cc-1d60-400a-9f0a-53939a5393cc")
-	)
-	(wire
-		(pts
-			(xy 231.14 83.82) (xy 237.49 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e68bbdfc-ed9b-4254-ae6d-9e7be9732560")
 	)
 	(wire
 		(pts
@@ -4835,7 +4815,7 @@
 		(uuid "ceaf5a3c-2ef2-447d-afb9-d080a1990d75")
 	)
 	(label "VSENSE"
-		(at 222.25 93.98 0)
+		(at 227.33 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5280,6 +5260,198 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 237.49 78.74 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07201bdc-d329-4248-b9ff-3621a6c1017c")
+		(property "Reference" "R26"
+			(at 240.03 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0"
+			(at 240.03 80.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 236.474 78.486 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603JR-070RL"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 0 OHM JUMPER 1/10W 0603"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current" ""
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "75V"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Cost" "0.0017"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfg Part #" "RC0603JR-070RL"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C95177"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TC" ""
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "100mW"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tol" "±5%"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2292d7d0-2d43-4bad-9479-84c1398bc148")
+		)
+		(pin "2"
+			(uuid "65728cbd-d69e-4e04-acf1-54f36cf23de7")
+		)
+		(instances
+			(project "dnc_hw"
+				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/df8dd51f-1e12-498a-8bd1-b79cac3ffc30"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 74.93 96.52 0)
 		(unit 1)
@@ -5474,7 +5646,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 237.49 88.9 0)
+		(at 237.49 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5484,8 +5656,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "151dccb1-1b1b-4deb-a73b-5fed9fd7a044")
-		(property "Reference" "R27"
-			(at 240.03 87.6299 0)
+		(property "Reference" "R28"
+			(at 240.03 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5496,7 +5668,7 @@
 			)
 		)
 		(property "Value" "1.91k"
-			(at 240.03 90.1699 0)
+			(at 240.03 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5507,7 +5679,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 238.506 89.154 90)
+			(at 238.506 98.044 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5518,7 +5690,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-071K91L"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5529,7 +5701,7 @@
 			)
 		)
 		(property "Description" "RES 1.91K OHM 1% 1/10W 0603"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5540,7 +5712,7 @@
 			)
 		)
 		(property "Tol" "±1%"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5551,7 +5723,7 @@
 			)
 		)
 		(property "Power" "100mW"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5562,7 +5734,7 @@
 			)
 		)
 		(property "TC" "±100ppm/°C"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5573,7 +5745,7 @@
 			)
 		)
 		(property "Current" ""
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5584,7 +5756,7 @@
 			)
 		)
 		(property "Voltage" "75V"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5595,7 +5767,7 @@
 			)
 		)
 		(property "Cost" "0.0018"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5606,7 +5778,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5617,7 +5789,7 @@
 			)
 		)
 		(property "LCSC Part #" "C185353"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5628,7 +5800,7 @@
 			)
 		)
 		(property "Mfg Part #" "RC0603FR-071K91L"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5639,7 +5811,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 237.49 88.9 0)
+			(at 237.49 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5658,7 +5830,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/df8dd51f-1e12-498a-8bd1-b79cac3ffc30"
-					(reference "R27")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -8442,7 +8614,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 237.49 92.71 0)
+		(at 237.49 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8453,7 +8625,7 @@
 		(fields_autoplaced yes)
 		(uuid "6314e7ad-4dec-4654-b3e6-771c459d979b")
 		(property "Reference" "#PWR065"
-			(at 237.49 99.06 0)
+			(at 237.49 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8464,7 +8636,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 237.49 97.79 0)
+			(at 237.49 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8474,7 +8646,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 237.49 92.71 0)
+			(at 237.49 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8485,7 +8657,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 237.49 92.71 0)
+			(at 237.49 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8496,7 +8668,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 237.49 92.71 0)
+			(at 237.49 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11090,7 +11262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a22fdaf5-45d2-4ba3-abbd-aa1320213102")
-		(property "Reference" "R28"
+		(property "Reference" "R29"
 			(at 252.73 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11264,7 +11436,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/df8dd51f-1e12-498a-8bd1-b79cac3ffc30"
-					(reference "R28")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -12950,7 +13122,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 237.49 78.74 0)
+		(at 237.49 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12960,8 +13132,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c977413d-038b-4462-9690-52e57f1a4ec1")
-		(property "Reference" "R26"
-			(at 240.03 77.4699 0)
+		(property "Reference" "R27"
+			(at 240.03 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12972,7 +13144,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 240.03 80.0099 0)
+			(at 240.03 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12983,7 +13155,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 238.506 78.994 90)
+			(at 238.506 87.884 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12994,7 +13166,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/download/specsheet/RC0603FR-0710KL"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13005,7 +13177,7 @@
 			)
 		)
 		(property "Description" "RES 10K OHM 1% 1/10W 0603"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13016,7 +13188,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13027,7 +13199,7 @@
 			)
 		)
 		(property "Mfg Part #" "RC0603FR-0710KL"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13038,7 +13210,7 @@
 			)
 		)
 		(property "LCSC Part #" "C98220"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13049,7 +13221,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13060,7 +13232,7 @@
 			)
 		)
 		(property "Cost" "0.0017"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13071,7 +13243,7 @@
 			)
 		)
 		(property "Voltage" "75V"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13082,7 +13254,7 @@
 			)
 		)
 		(property "Current" ""
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13093,7 +13265,7 @@
 			)
 		)
 		(property "TC" "±100ppm/°C"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13104,7 +13276,7 @@
 			)
 		)
 		(property "Power" "100mW"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13115,7 +13287,7 @@
 			)
 		)
 		(property "Tol" "±1%"
-			(at 237.49 78.74 0)
+			(at 237.49 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13134,7 +13306,7 @@
 		(instances
 			(project "dnc_hw"
 				(path "/abee636e-ad3a-4ba4-b95f-d0cf4a6d3d85/df8dd51f-1e12-498a-8bd1-b79cac3ffc30"
-					(reference "R26")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -14145,7 +14317,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "B340A"
+		(property "Value" "PDS540"
 			(at 200.66 79.6924 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14156,7 +14328,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_PowerDI-5"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14167,7 +14339,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30891.pdf"
+		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/ds30482.pdf"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14178,7 +14350,7 @@
 				)
 			)
 		)
-		(property "Description" "DIODE SCHOTTKY 40V 3A SMA"
+		(property "Description" "DIODE SCHOTTKY 40V 5A POWERDI5"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14200,7 +14372,7 @@
 				)
 			)
 		)
-		(property "Mfg Part #" "B340A-13-F"
+		(property "Mfg Part #" "PDS540-13"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14211,7 +14383,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C85098"
+		(property "LCSC Part #" "C110513"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14233,7 +14405,7 @@
 				)
 			)
 		)
-		(property "Cost" "0.0801"
+		(property "Cost" "0.3656"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14255,7 +14427,7 @@
 				)
 			)
 		)
-		(property "Current" "3A"
+		(property "Current" "5A"
 			(at 198.12 78.74 0)
 			(hide yes)
 			(show_name no)
