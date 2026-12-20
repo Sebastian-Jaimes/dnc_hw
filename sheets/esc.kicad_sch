@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${TITLE}")
-		(date "2026-12-12")
+		(date "${ISSUE_DATE}")
 		(rev "${REVISION}")
 		(company "${COMPANY}")
 	)
