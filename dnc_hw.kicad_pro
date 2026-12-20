@@ -842,6 +842,18 @@
       {
         "netclass": "HIGH_SPEED",
         "pattern": "*/LINK_MISO"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "*/VIN_BUCK"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "*/PH_5V"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "*/SW_3V3"
       }
     ]
   },
